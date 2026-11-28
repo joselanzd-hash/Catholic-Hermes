@@ -31,3 +31,5 @@ El fondo del medallón cambia de `#FCF4E0` a `#1D2D44`. Tras la revisión 1, se 
 
 Contraste de Noche: cuerpo/medallón 11,19:1; detalles/cuerpo 10,14:1; detalles/sombra 6,92:1. Los filetes de 12 px están sobre los rellenos y sombras. Las estrellas de Día son decorativas. No se añaden brillos, degradados ni figuras humanas.
 Fuente de estilo: [símbolo Catholic1](../../source/Catholic1-logo.svg), renders y [especificación](../../../CATHOLIC1.md). Las estrellas y la cinta del libro reutilizan directamente geometría vectorial del símbolo original, adaptada a escala; el rosario toma la disposición colgante simplificada del logo.
+
+Revisión 2: excepciones aprobadas para la revisión de contraste: cruz marina en ambos temas, barra sin conexión marina de Noche; cuerpo de paloma navy y detalles invertidos. El rosario de Día conserva el oro limpio por decisión del dueño.

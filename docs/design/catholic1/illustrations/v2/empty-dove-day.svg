@@ -2,15 +2,15 @@
   <g id="medallion">
     <path d="M56 256a200 200 0 1 0 400 0a200 200 0 1 0 -400 0Z" fill="#FCF4E0"/>
   </g>
-  <g id="ivory">
-    <path d="M114 209Q182 215 232 274Q204 198 244 139Q285 175 283 252Q302 221 327 225Q350 229 359 252L384 263L359 277Q346 311 306 325Q253 390 137 384L173 350L121 334Q169 332 199 311Q137 274 114 209Z" fill="#FCF4E0"/>
+  <g id="navy">
+    <path d="M114 209Q182 215 232 274Q204 198 244 139Q285 175 283 252Q302 221 327 225Q350 229 359 252L384 263L359 277Q346 311 306 325Q253 390 137 384L173 350L121 334Q169 332 199 311Q137 274 114 209Z" fill="#10345C"/>
   </g>
   <g id="warm">
     <path d="M114 209Q182 215 232 274Q245 301 278 300Q247 328 199 311Q137 274 114 209Z" fill="#F8E8BC"/>
   </g>
-  <g id="details">
-    <path d="M114 209Q182 215 232 274Q245 301 278 300" fill="none" stroke="#10345C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M323 250a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z" fill="#10345C"/>
+  <g id="dove-details">
+    <path d="M114 209Q182 215 232 274Q245 301 278 300" fill="none" stroke="#FCF4E0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M323 250a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z" fill="#FCF4E0"/>
   </g>
   <g id="gold">
     <path d="M114 209Q182 215 232 274Q204 198 244 139Q285 175 283 252Q302 221 327 225Q350 229 359 252L384 263L359 277Q346 311 306 325Q253 390 137 384L173 350L121 334Q169 332 199 311Q137 274 114 209Z" fill="none" stroke="#DCA83C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>

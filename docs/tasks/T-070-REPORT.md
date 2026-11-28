@@ -11,3 +11,13 @@ Se actualizan los 18 SVG maestros, 36 PNG de 288/384 px y las cuatro láminas de
 - Pulido: halo y cuerpo de vela separados, barra de nube acortada y estrechada, contornos del oro simplificados. La vela conserva más de seis paths para separar los colores y filetes; la cifra de seis formas se interpreta como elementos visuales. La paloma y los detalles dorados de Día son intencionalmente claros; pendientes de nueva revisión del crítico.
 
 Revisión visual de las cuatro láminas a tamaño nominal: [Día](../design/catholic1/illustrations/v2/_contact-day.png), [Noche](../design/catholic1/illustrations/v2/_contact-night.png), [marca Día](../design/catholic1/illustrations/v2/_brand-day.png), [marca Noche](../design/catholic1/illustrations/v2/_brand-night.png). Sin modificación de app, sin tests ni verificación en dispositivo. Referencias: T-070-REVIEW.md, T-070-CRITICA-1.md, símbolo Catholic1.
+
+## Revisión 2
+
+Según el mensaje actual de INBOX-Chaty y T-070-REVIEW.md, revisión 2:
+
+- Paloma: cuerpo en el grupo navy, marino #10345C de Día y marfil #EDE6D8 de Noche. Ala en warm, ojo y línea del ala en dove-details (marfil #FCF4E0 / marino #10345C). Contraste cuerpo/medallón: 11,49:1 Día y 11,19:1 Noche.
+- Cruz: cuerpo y sombra de Noche en #10345C y #0C2848; se quita details-cross en ambos temas. Contraste cuerpo/nimbo 10,35:1.
+- Sin conexión: barra de Noche en #10345C con filete de 12 px oro #E3B65A. Se acortan ambos extremos en las dos variantes, hasta quedar prácticamente contenidos en la nube. Contraste barra/cuerpo de Noche 10,14:1.
+- Rosario: oro limpio de Día #DCA83C conforme a la decisión (a). Extremos a y167 (+12 px), desplazados 11 px hacia dentro para conservar aire de 6,84 px respecto a la cuenta vecina; se ajustan los extremos del hilo en ambos temas.
+- Reexportadas e inspeccionadas las cuatro láminas y los PNG. Validación: grupos monocolor, dimensiones y alfa de esquina, cero incidencias. Se conservan las otras cinco ilustraciones aprobadas sin retoques opcionales. No se ha probado en dispositivo; queda pendiente la ronda 3 del crítico y la integración (T-073 punto 5).
