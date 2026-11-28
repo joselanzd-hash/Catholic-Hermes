@@ -1,9 +1,13 @@
-# T-070 · Informe de entrega
+# T-070 · Informe de entrega · revisión 1
 
-- Nueve medallas en duotono relleno, en las dos apariencias: [colección v2](../design/catholic1/illustrations/v2/README.md).
-- 18 SVG maestros con paths y grupos identificados, 36 PNG transparentes de 288/384 px y cuatro láminas ([Día](../design/catholic1/illustrations/v2/_contact-day.png), [Noche](../design/catholic1/illustrations/v2/_contact-night.png), [marca Día](../design/catholic1/illustrations/v2/_brand-day.png), [marca Noche](../design/catholic1/illustrations/v2/_brand-night.png)). La geometría de las estrellas y de la cinta del libro proviene directamente del símbolo original; los motivos restantes son genéricos y redibujados.
-- Validación de archivos: 18 SVG, 40 PNG, 0 errores de estructura, grosores mínimos, dimensiones y transparencia de esquina. Revisión visual de las cuatro láminas a tamaño nominal, con el símbolo a 46 px.
-- Contraste WCAG de los colores: Día, marino/medallón 11,49:1. Noche, `#2C4A72`/`#1D2D44` 1,54:1 (la combinación pedida no alcanza 3:1 por sí sola); el filete oro/medallón alcanza 7,35:1 y el marfil/medallón 12,68:1. El oro de las estrellas de Día es decorativo, y los motivos claros tienen delimitación marina. Pendiente del crítico verificar las siluetas y el aspecto en la app.
-- Decisiones de diseño: marino de segundo plano de Noche `#213A5B`; arco común de estrellas en las nueve, incluido el error (sin chispa adicional); geometría de rosario simplificada para 96 dp.
-- Fuentes: AGENTS.md, docs/tasks/README.md, T-070.md, EDITORIAL-RULES-1.8.md, CATHOLIC1.md (§§1, 2, 5.8 y 8), recursos de marca en source/.
-- Sin cambios en app/, código, versiones o contenidos. Sin tests ni compilación. No se ha realizado comprobación en dispositivo; queda pendiente el crítico del coordinador y la integración.
+Se actualizan los 18 SVG maestros, 36 PNG de 288/384 px y las cuatro láminas del [README](../design/catholic1/illustrations/v2/README.md). Día y Noche comparten geometría.
+
+- H1: filetes oro en paths de trazo, posteriores a las sombras. Medidos en los PNG de 384 px, con tolerancia RGB total ≤12 frente al oro de cada tema y conversión a unidades de 512: corazón y=233, 10,7 px a ambos lados; lupa y=245, 10,7 px a ambos lados; diario y=265, 10,7 px a ambos lados; libro x=176, 10,7 px arriba y abajo; nube x=309, 10,7 px en base. Los bordes suavizados completan el ancho nominal de 12 px. Las cinco medidas de H1 son iguales en ambos temas.
+- H2: halo r52 en (256,160), detrás del cuerpo; mecha de 12 px, marfil cálido en Noche, desde y195 hasta 231, solapada 18 px por la llama.
+- H3: cinco cuentas por lado de r15 sin borde, extremos y cuenta central de r22; separación mínima de centros respecto a radios sumados ≥6 px; hilo de 8 px, metal oscuro en Noche; cruz hasta y431, a 25 px del borde inferior del medallón.
+- M1: opción b del dueño: cuerpo `#EDE6D8`, sombra `#C9BFAE`, detalles `#10345C`, oro `#E3B65A` y medallón `#1D2D44`. Contrastes 11,19:1 cuerpo/medallón, 10,14:1 detalle/cuerpo, 6,92:1 detalle/sombra.
+- M2: los 18 XML tienen grupos monocolor; cero grupos con múltiples colores. Los grupos adicionales o sufijados identifican el rol y el orden de dibujo.
+- M3–M6: mango acortado; nimbo cálido y filete oro, sombra derecha, sin cuña; paloma sin aro exterior, tallo y hojas rellenas; corazón con llama asimétrica de base ancha y cruz de 16 px separada 8 px.
+- Pulido: halo y cuerpo de vela separados, barra de nube acortada y estrechada, contornos del oro simplificados. La vela conserva más de seis paths para separar los colores y filetes; la cifra de seis formas se interpreta como elementos visuales. La paloma y los detalles dorados de Día son intencionalmente claros; pendientes de nueva revisión del crítico.
+
+Revisión visual de las cuatro láminas a tamaño nominal: [Día](../design/catholic1/illustrations/v2/_contact-day.png), [Noche](../design/catholic1/illustrations/v2/_contact-night.png), [marca Día](../design/catholic1/illustrations/v2/_brand-day.png), [marca Noche](../design/catholic1/illustrations/v2/_brand-night.png). Sin modificación de app, sin tests ni verificación en dispositivo. Referencias: T-070-REVIEW.md, T-070-CRITICA-1.md, símbolo Catholic1.

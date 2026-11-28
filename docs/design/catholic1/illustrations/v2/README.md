@@ -2,8 +2,7 @@
 
 Nueve ilustraciones genéricas, creadas por Chaty (IA) el 28-11-2026. Segunda dirección de arte de P6: formas planas rellenas, filete dorado, medallón de 400 px y arco común de tres estrellas de la corona original.
 
-Cada motivo tiene dos SVG maestros con viewBox 512 × 512, Día (`-day.svg`) y Noche (`-night.svg`), y cuatro PNG transparentes a 288 y 384 px (`-day-288.png`, `-day-384.png`, `-night-288.png`, `-night-384.png`). Los sufijos indican tema y tamaño, no cambian el motivo. Los SVG usan únicamente grupos y paths, con los ids `medallion`, `navy`, `navy-dark`, `ivory` y `gold`. Los colores se aplican explícitamente por path (incluidos los filetes).
-
+Cada motivo tiene dos SVG maestros de 512 × 512, Día (`-day.svg`) y Noche (`-night.svg`), y cuatro PNG transparentes a 288 y 384 px. La geometría es idéntica entre temas. Los SVG usan grupos y paths; cada grupo contiene un único color, y los filetes se dibujan como trazos separados sobre las sombras. Los sufijos numéricos distinguen grupos del mismo rol que necesitan distinto orden de pintado; `details`, `warm`, `wick` y `thread` distinguen los detalles y excepciones de color.
 | Motivo | Día | Noche |
 |---|---|---|
 | empty-search | [SVG](empty-search-day.svg) · [3×](empty-search-day-288.png) · [4×](empty-search-day-384.png) | [SVG](empty-search-night.svg) · [3×](empty-search-night-288.png) · [4×](empty-search-night-384.png) |
@@ -28,8 +27,7 @@ Día sobre `#FCFAF6`, Noche sobre `#0E1A2B`. Cada ilustración tiene 96 × 96 px
 
 ### Paleta y contraste
 
-El fondo del medallón cambia de `#FCF4E0` a `#1D2D44`. El cuerpo marino pasa de `#10345C` a `#2C4A72`; el segundo plano de `#0C2848` a `#213A5B` (derivado oscuro para Noche). El oro pasa de `#DCA83C` a `#E3B65A`. Se conservan los marfiles. Sin gradientes, filtros, sombras ni figuras humanas.
+El fondo del medallón cambia de `#FCF4E0` a `#1D2D44`. Tras la revisión 1, se aplica la opción b de Noche: cuerpo `#EDE6D8`, segundo plano `#C9BFAE`, detalles `#10345C`, oro `#E3B65A`. El nimbo conserva `#F8E8BC`, la mecha de Noche usa ese mismo tono y el hilo del rosario `#B47C20`. Día conserva marino `#10345C`, sombra `#0C2848` y oro `#DCA83C`.
 
-En Día el cuerpo marino contrasta 11,49:1 sobre el medallón. En Noche la pareja de marinos especificada solo alcanza 1,54:1: la silueta se separa gracias al filete de oro (7,35:1 frente al medallón, 4,77:1 frente al cuerpo), o al marfil (12,68:1). En Día, las formas claras/doradas se distinguen mediante un borde marino; el oro aislado de las estrellas es decorativo (1,97:1). En el error sin conexión se conserva exclusivamente el arco común de marca, sin destello adicional.
-
+Contraste de Noche: cuerpo/medallón 11,19:1; detalles/cuerpo 10,14:1; detalles/sombra 6,92:1. Los filetes de 12 px están sobre los rellenos y sombras. Las estrellas de Día son decorativas. No se añaden brillos, degradados ni figuras humanas.
 Fuente de estilo: [símbolo Catholic1](../../source/Catholic1-logo.svg), renders y [especificación](../../../CATHOLIC1.md). Las estrellas y la cinta del libro reutilizan directamente geometría vectorial del símbolo original, adaptada a escala; el rosario toma la disposición colgante simplificada del logo.
