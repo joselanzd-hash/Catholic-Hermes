@@ -50,7 +50,7 @@
             android:strokeColor="#10345C"
             android:strokeWidth="8"
             android:strokeLineCap="round"
-            android:strokeLineJoin=""
+            android:strokeLineJoin="miter"
             android:pathData="M177 207Q206 200 231 216M183 240Q207 235 230 247M282 216Q307 200 335 207M282 247Q308 235 329 240" />
     </group>
 </vector>
