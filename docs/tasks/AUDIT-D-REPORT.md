@@ -43,3 +43,7 @@ Los 13 casos que el primer parser marcó no son citas bíblicas inválidas:
 | `Homilías sobre Mateo 72,1` (2 apariciones) | Homilía 72, punto 1 |
 
 Se comprobaron también `Ps 119:89-176`, `Gen 3:15`, `Ex 19:1-20:17`, `Is 52:13-53:12`, `Lc 24:44-49` y los rangos de varias capas; todas resolvieron dentro de `bible_es.json`. No se detectaron capítulo/versículo fuera de rango ni libro inexistente.
+
+## 3. Referencias del Catecismo
+
+**Recuento en `app/src/main`:** 1.533 apariciones / 403 números distintos; **0 fuera de 1–2865**. En tests hay 9 apariciones, incluido el `CIC 9999` intencional de `GlobalSearchIndexTest.kt` como caso negativo; en informes/docs hay 368 apariciones, también con ese 9999 falso. Sin problemas en contenido.
