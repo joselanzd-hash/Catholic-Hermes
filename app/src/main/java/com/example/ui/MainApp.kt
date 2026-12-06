@@ -1332,7 +1332,7 @@ fun MainApp(
 }
 
 /** The More tab's contents, grouped by what the reader has come to do. */
-private fun moreSections(
+internal fun moreSections(
     language: AppLanguage,
     open: (AppDestination) -> Unit
 ): List<MoreSection> {

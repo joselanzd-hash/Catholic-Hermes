@@ -1085,7 +1085,7 @@ object LumenKit : AppKit {
     }
 
     @Composable
-    override fun SegmentedTabs(options: List<String>, selectedIndex: Int, onSelect: (Int) -> Unit, modifier: Modifier, optionTags: List<String?>, optionDescriptions: List<String?>, compactOptions: List<String>) {
+    override fun SegmentedTabs(options: List<String>, selectedIndex: Int, onSelect: (Int) -> Unit, modifier: Modifier, optionTags: List<String?>, optionDescriptions: List<String?>, compactOptions: List<String>, allowTwoLines: Boolean) {
         if (LocalHeaderPlacement.current == AppHeaderPlacement.SidePanel) {
             val design = LocalAppDesign.current
             val p = design.palette
@@ -1257,7 +1257,9 @@ object LumenKit : AppKit {
                             Text(label, style = styles.subhead.copy(fontWeight = if (active) FontWeight.SemiBold else FontWeight.Medium,
                                     fontSize = styles.subhead.fontSize * labelScale),
                                 color = ink,
-                                maxLines = 1, textAlign = TextAlign.Center,
+                                maxLines = if (allowTwoLines) 2 else 1,
+                                overflow = if (allowTwoLines) TextOverflow.Clip else TextOverflow.Ellipsis,
+                                textAlign = TextAlign.Center,
                                 modifier = if (description != null) Modifier.clearAndSetSemantics {} else Modifier)
                         }
                     }

@@ -215,7 +215,35 @@ fun BeginnerJourneyScreen(currentLanguage: AppLanguage, onOpenBible: () -> Unit,
         l.journey("La fe se vive con otros. Una parroquia es una comunidad local para la Misa, los sacramentos y el servicio. Si deseas hacerte católico, pregunta por el proceso local de iniciación cristiana. Puedes pedir una conversación sin comprometerte a nada.", "Faith is lived with others. A parish is a local community for Mass, the sacraments and service. If you wish to become Catholic, ask about the local Christian initiation process. You can request a conversation without making a commitment.", "A fé é vivida com outros. Uma paróquia é uma comunidade local para a Missa, os sacramentos e o serviço. Se deseja se tornar católico, pergunte pelo processo local de iniciação cristã. Você pode pedir uma conversa sem compromisso."),
         l.journey("Elige algo pequeño: unos minutos de oración, un pasaje del Evangelio y un gesto concreto de caridad. La vida sacramental y la comunidad sostienen este camino. Un día perdido es una invitación a volver, no una medida de tu valor ante Dios.", "Choose something small: a few minutes of prayer, a Gospel passage and a concrete act of charity. Sacramental life and community sustain this path. A missed day is an invitation to return, never a measure of your worth before God.", "Escolha algo pequeno: alguns minutos de oração, uma passagem do Evangelho e um gesto concreto de caridade. A vida sacramental e a comunidade sustentam este caminho. Um dia perdido é um convite a voltar, nunca uma medida de seu valor diante de Deus.")
     )
-    val sources = listOf("John 1:35–39", "Matthew 6:9–13; CCC 2759", "CCC 125–127", "CCC 1346–1355, 1385; Code of Canon Law 844 §1, 916", "CCC 1451–1460; Code of Canon Law 916, 988 §1", "CCC 1212, 2179", "CCC 2447, 2697–2699")
+    val sources = when (currentLanguage) {
+        AppLanguage.ES -> listOf(
+            "Jn 1,35-39",
+            "Mt 6,9-13; CEC 2759",
+            "CEC 125-127",
+            "CEC 1346-1355, 1385; CIC 844 §1, 916",
+            "CEC 1451-1460; CIC 916, 988 §1",
+            "CEC 1212, 2179",
+            "CEC 2447, 2697-2699"
+        )
+        AppLanguage.EN -> listOf(
+            "John 1:35–39",
+            "Matthew 6:9–13; CCC 2759",
+            "CCC 125–127",
+            "CCC 1346–1355, 1385; Code of Canon Law 844 §1, 916",
+            "CCC 1451–1460; Code of Canon Law 916, 988 §1",
+            "CCC 1212, 2179",
+            "CCC 2447, 2697–2699"
+        )
+        AppLanguage.PT -> listOf(
+            "Jo 1,35-39",
+            "Mt 6,9-13; CIC 2759",
+            "CIC 125-127",
+            "CIC 1346-1355, 1385; Código de Direito Canônico 844 §1, 916",
+            "CIC 1451-1460; Código de Direito Canônico 916, 988 §1",
+            "CIC 1212, 2179",
+            "CIC 2447, 2697-2699"
+        )
+    }
     val sourceUrls = listOf("https://bible.usccb.org/bible/john/1", "https://www.vatican.va/archive/ENG0015/_INDEX.HTM", "https://www.vatican.va/archive/ENG0015/_INDEX.HTM", "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass", "https://www.vatican.va/archive/ENG0015/_INDEX.HTM", "https://www.vatican.va/archive/ENG0015/_INDEX.HTM", "https://www.vatican.va/archive/ENG0015/_INDEX.HTM")
     AppEdgeToEdge()
     val uri = androidx.compose.ui.platform.LocalUriHandler.current
@@ -256,7 +284,7 @@ fun BeginnerJourneyScreen(currentLanguage: AppLanguage, onOpenBible: () -> Unit,
                     AppSecondaryCapsule(l.journey("Paso siguiente", "Next step", "Próximo passo"), onClick = { selected++; store.advance(selected); if (selected == titles.lastIndex) store.complete() }, fillWidth = true, tag = "journey_next")
                 }
                 Spacer(Modifier.height(14.dp))
-                Text(l.journey("Guía editorial · Fuentes: ", "Editorial guide · Sources: ", "Guia editorial · Fontes: ") + sources[selected], style = styles.footnote, color = p.textSecondary)
+                Text(when (currentLanguage) { AppLanguage.ES -> "Fuentes: "; AppLanguage.EN -> "Sources: "; AppLanguage.PT -> "Fontes: " } + sources[selected], style = styles.footnote, color = p.textSecondary)
                 Row(
                     Modifier.heightIn(min = 48.dp).lumenPress({ uri.openUri(sourceUrls[selected]) }, 0.97f).testTag("journey_source"),
                     verticalAlignment = androidx.compose.ui.Alignment.CenterVertically

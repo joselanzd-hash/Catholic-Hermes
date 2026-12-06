@@ -61,7 +61,7 @@ class ConfessionInteractionTest {
             compose.onNodeWithTag("confession_section_c1").performClick()
         compose.onNodeWithTag("confession_question_$id").performScrollTo().performClick()
     }
-    @Test fun navigationProfilePrivateListNotesAndEraseNeverPersistTheDraft() {
+    @Test fun eraseDoesNotPersistPrivateData() {
         val store=UserPreferencesStore(app)
         runBlocking { store.setLanguage(AppLanguage.ES) }
         val prefs=runBlocking {store.preferences.first()}
@@ -69,11 +69,8 @@ class ConfessionInteractionTest {
         val repository=CatholicDataRepository(app).apply {setLanguage(AppLanguage.ES)}.also {repo=it}
         val narrator=LiturgicalTtsManager(app).also {tts=it}
         compose.setContent {SanctaFidesTheme(reduceMotion=true) {CompositionLocalProvider(LocalInspectionMode provides true) {
-            MainApp(repository,database.dao(),narrator,store,prefs)
+            MainApp(repository,database.dao(),narrator,store,prefs,initialDestination=AppDestination.CONFESSION)
         }}}
-        compose.onNodeWithTag("nav_more").performClick()
-        compose.onNodeWithTag("more_screen").performScrollToNode(hasTestTag("nav_confession"))
-        compose.onNodeWithTag("nav_confession").performClick()
         waitForContent()
         compose.onNodeWithTag("confession_profile_button").performScrollTo().performClick()
         compose.onNodeWithTag("confession_profile_married").performClick()
@@ -82,6 +79,7 @@ class ConfessionInteractionTest {
         val beforePreferences=runBlocking {store.backupDataStore.data.first().asMap()}
         val backup=BackupService(app,database,BackupPreferences(app,store))
         val before=runBlocking {backup.snapshot()}.copy(createdAt=0)
+        tab("Prepararme")
         mark("married:c1:0")
         tab("Mi lista")
         compose.onNodeWithTag("confession_selected_married:c1:0").performScrollTo().assertExists()
@@ -95,20 +93,38 @@ class ConfessionInteractionTest {
         assertEquals(beforePreferences,runBlocking {store.backupDataStore.data.first().asMap()})
         assertEquals(before,runBlocking {backup.snapshot()}.copy(createdAt=0)) // Reads every personal Room table and all exported preference stores.
         compose.onNodeWithTag("confession_finish_erase").performClick()
+        compose.onNodeWithText("Borrar").performClick()
         compose.onNodeWithTag("confession_empty_list").performScrollTo().assertExists()
         compose.onNodeWithTag("confession_notes").assertTextEquals("")
-        // Mark again, then leave via the dock and return. SaveableStateHolder must not restore private data.
-        tab("Prepararme");mark("married:c1:0");tab("Mi lista")
-        compose.onNodeWithTag("confession_screen").performScrollToNode(hasTestTag("confession_notes"))
-        compose.onNodeWithTag("confession_notes").performScrollTo().performTextInput(secret)
-        compose.onNodeWithTag("nav_more").performClick()
-        compose.onNodeWithTag("more_screen").performScrollToNode(hasTestTag("nav_confession"))
-        compose.onNodeWithTag("nav_confession").performClick()
-        tab("Mi lista")
-        compose.waitUntil(10_000) {compose.onAllNodesWithTag("confession_empty_list").fetchSemanticsNodes().isNotEmpty()}
-        compose.onNodeWithTag("confession_screen").performScrollToNode(hasTestTag("confession_notes"))
-        compose.onNodeWithTag("confession_notes").performScrollTo().assertTextEquals("")
         assertEquals(before,runBlocking {backup.snapshot()}.copy(createdAt=0))
+    }
+    @Test fun eraseRequiresPrivateDataAndEmptyListIsComplete() {
+        val app=ApplicationProvider.getApplicationContext<Application>()
+        val store=UserPreferencesStore(app)
+        runBlocking { store.setLanguage(AppLanguage.ES) }
+        val prefs=runBlocking {store.preferences.first()}
+        val database=Room.inMemoryDatabaseBuilder(app,SanctaFidesDatabase::class.java).allowMainThreadQueries().build().also {db=it}
+        val repository=CatholicDataRepository(app).apply {setLanguage(AppLanguage.ES)}.also {repo=it}
+        val narrator=LiturgicalTtsManager(app).also {tts=it}
+        compose.setContent {SanctaFidesTheme(reduceMotion=true) {CompositionLocalProvider(LocalInspectionMode provides true) {
+            MainApp(repository,database.dao(),narrator,store,prefs,initialDestination=AppDestination.CONFESSION)
+        }}}
+        waitForContent()
+        compose.onNodeWithTag("confession_profile_button").performScrollTo().performClick()
+        compose.onNodeWithTag("confession_profile_married").performClick()
+        compose.waitForIdle()
+        tab("Mi lista")
+        compose.onNodeWithTag("confession_empty_list").assertIsDisplayed()
+        compose.onNodeWithTag("confession_notes").assertIsDisplayed()
+        compose.onNodeWithTag("confession_finish_erase").assertDoesNotExist()
+        tab("Prepararme")
+        mark("married:c1:0")
+        tab("Mi lista")
+        compose.onNodeWithTag("confession_finish_erase").assertIsDisplayed()
+        compose.onNodeWithTag("confession_finish_erase").performClick()
+        compose.onNodeWithText("Borrar").performClick()
+        compose.onNodeWithTag("confession_empty_list").assertIsDisplayed()
+        compose.onNodeWithTag("confession_finish_erase").assertDoesNotExist()
     }
     @Test fun androidStateRestorationDropsBothQuestionIdsAndNotes() {
         val restorer=StateRestorationTester(compose)

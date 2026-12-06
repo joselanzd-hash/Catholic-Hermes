@@ -634,7 +634,7 @@ Los avisos transitorios (confirmaciones, «guardado», errores de red; hoy son t
 - Ancho: `clamp(0,32 W, 256, 340)`: **285** a 891 y **256** a 800.
 - **Fila 1** (y = `S` … `S + 44`):
   - atrás (`nav_back`, 44) en `x = max(16, safeStart + 8)`;
-  - a su derecha, el selector `Rosario | Coronilla` (`DevotionSwitch`), de 205 / 176 de ancho: 2 segmentos de 102 / 88, en los que caben «Coronilla», «Coroinha» y «Chaplet».
+  - a su derecha, el selector `Rosario | Coronilla` (`DevotionSwitch`), de 205 / 176 de ancho: 2 segmentos de 102 / 88, en los que caben «Coronilla», «Terço» y «Chaplet».
   - *Es el único lugar del selector, en el boceto y en la especificación.*
 - **Bloque inferior fijo**, desde `H − B` hacia arriba, con huecos de 6:
   - **«Anterior»** (`prev_bead_button` / `prev_mercy_step_button`): cápsula de 48 de alto y ≥ 120 de ancho, con icono y rótulo, en `x = 40`. Está bajo el pulgar izquierdo.

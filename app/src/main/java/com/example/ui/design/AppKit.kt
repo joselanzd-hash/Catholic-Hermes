@@ -156,7 +156,8 @@ interface AppKit {
         modifier: Modifier,
         optionTags: List<String?>,
         optionDescriptions: List<String?>,
-        compactOptions: List<String> = emptyList()
+        compactOptions: List<String> = emptyList(),
+        allowTwoLines: Boolean = false
     )
 
     /** Scrollable filter chips for larger option sets. */

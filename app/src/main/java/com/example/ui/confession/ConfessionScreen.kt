@@ -47,6 +47,7 @@ fun ConfessionScreen(
     profileSaveFailed: Boolean = false
 ) {
     AppEdgeToEdge()
+    SecureWindow(enabled = active)
     fun tr(es: String, en: String, pt: String) = when (language) { AppLanguage.ES -> es; AppLanguage.EN -> en; AppLanguage.PT -> pt }
     val catalog = remember { ConfessionCatalog.default }
     var retry by remember { mutableIntStateOf(0) }
@@ -135,7 +136,7 @@ fun ConfessionScreen(
             eyebrow = tr("Un encuentro con la misericordia", "An encounter with mercy", "Um encontro com a misericórdia")) }
         item("tabs") { AppSegmentedTabs(
             listOf(tr("Prepararme", "Prepare", "Preparar-me"), tr("Mi lista", "My list", "Minha lista"), tr("Sacramento", "Sacrament", "Sacramento")),
-            section, { section = it }, Modifier.testTag("confession_tabs")) }
+            section, { section = it }, Modifier.testTag("confession_tabs"), allowTwoLines = true) }
         if (!privacyAcknowledged) item("privacy") {
             AppCard(Modifier.fillMaxWidth().padding(horizontal = design.spacing.gutter).testTag("confession_privacy_notice")) {
                 Text(tr("Una lista temporal", "A temporary list", "Uma lista temporária"),
@@ -221,21 +222,24 @@ fun ConfessionScreen(
         }
     }
     if (section == 1 && data != null) {
-        AppSecondaryButton(
-            label = tr("Terminar y borrar", "Finish and erase", "Terminar e apagar"),
-            onClick = { confirmErase = true },
-            destructive = true,
-            modifier = gutter.padding(vertical = 16.dp).fillMaxWidth().testTag("confession_finish_erase")
-        )
-        if (confirmErase) AppConfirmDialog(
-            title = tr("¿Borrar la lista?", "Erase the list?", "Apagar a lista?"),
-            message = tr("Se borrarán las preguntas y notas de esta sesión.", "Questions and notes from this session will be erased.", "As perguntas e notas desta sessão serão apagadas."),
-            confirmLabel = tr("Borrar", "Erase", "Apagar"),
-            dismissLabel = tr("Cancelar", "Cancel", "Cancelar"),
-            onConfirm = { confirmErase = false; focus.clearFocus(); draft.clear() },
-            onDismiss = { confirmErase = false },
-            destructive = true
-        )
+        val hasPrivateData = draft.selected.isNotEmpty() || draft.notes.isNotBlank()
+        if (hasPrivateData) {
+            AppSecondaryButton(
+                label = tr("Terminar y borrar", "Finish and erase", "Terminar e apagar"),
+                onClick = { confirmErase = true },
+                destructive = true,
+                modifier = gutter.padding(vertical = 16.dp).fillMaxWidth().testTag("confession_finish_erase")
+            )
+            if (confirmErase) AppConfirmDialog(
+                title = tr("¿Borrar la lista?", "Erase the list?", "Apagar a lista?"),
+                message = tr("Se borrarán las preguntas y notas de esta sesión.", "Questions and notes from this session will be erased.", "As perguntas e notas desta sessão serão apagadas."),
+                confirmLabel = tr("Borrar", "Erase", "Apagar"),
+                dismissLabel = tr("Cancelar", "Cancel", "Cancelar"),
+                onConfirm = { confirmErase = false; focus.clearFocus(); draft.clear() },
+                onDismiss = { confirmErase = false },
+                destructive = true
+            )
+        }
     }
     }
     if (chooseProfile && data != null) AppSheet({ chooseProfile = false }, title = tr("Elegir perfil", "Choose profile", "Escolher perfil"), tag = "confession_profile_sheet") {

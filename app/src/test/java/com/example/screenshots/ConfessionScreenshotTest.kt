@@ -78,7 +78,11 @@ class ConfessionScreenshotTest(private val identity: DesignLanguage, private val
         compose.onNodeWithTag("confession_screen").performScrollToNode(hasTestTag("confession_notes"))
         compose.onNodeWithTag("confession_notes").performScrollTo().performTextInput("Recordar lo que quiero conversar.")
         compose.onNodeWithTag("confession_finish_erase").assertIsDisplayed();capture("list")
-        tab("El sacramento")
+        compose.onNodeWithTag("confession_finish_erase").performClick()
+        compose.waitForIdle()
+        capture("erase_dialog")
+        compose.onNodeWithText("Cancelar").performClick()
+        tab("Sacramento")
         compose.onNodeWithTag("confession_guide").performScrollTo().assertIsDisplayed();capture("guide")
     }
     @Test @Config(qualifiers="w320dp-h891dp-xhdpi") fun narrowLargeTextKeepsActionsReachable() {
@@ -102,9 +106,50 @@ class ConfessionScreenshotTest(private val identity: DesignLanguage, private val
                 }
             }
         }
-        tab("O sacramento")
+        tab("Sacramento")
         compose.onNodeWithTag("confession_guide").performScrollTo().assertIsDisplayed();capture("320_130_guide")
     }
+    private fun assertTabLabelComplete(label: String) {
+        compose.onNode(hasText(label) and hasAnyAncestor(hasTestTag("confession_tabs")), useUnmergedTree = true)
+            .performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.GetTextLayoutResult) { get ->
+                val results = mutableListOf<androidx.compose.ui.text.TextLayoutResult>()
+                get(results)
+                check(results.size == 1)
+                val layout = results.single()
+                repeat(layout.lineCount) { line ->
+                    check(!layout.isLineEllipsized(line) && layout.getLineLeft(line) >= -1f && layout.getLineRight(line) <= layout.multiParagraph.width + 1f) {
+                        "Tab label $label line $line is clipped"
+                    }
+                }
+            }
+    }
+
+    @Test @Config(qualifiers = "w360dp-h780dp-xhdpi")
+    fun ptListAndEraseDialog() {
+        render(AppLanguage.PT, 1f)
+        tab("Minha lista")
+        compose.onNodeWithTag("confession_empty_list").assertIsDisplayed()
+        capture("pt_empty_list")
+        tab("Preparar-me")
+        compose.onNodeWithTag("confession_section_c1").performScrollTo().performClick()
+        compose.onNodeWithTag("confession_question_single:c1:0").performScrollTo().performClick()
+        tab("Minha lista")
+        compose.onNodeWithTag("confession_finish_erase").assertIsDisplayed()
+        capture("pt_list")
+        compose.onNodeWithTag("confession_finish_erase").performClick()
+        compose.waitForIdle()
+        capture("pt_erase_dialog")
+    }
+
+    @Test @Config(qualifiers = "w360dp-h780dp-xhdpi")
+    fun sacramentoTabKeepsItsNameAt130Percent() {
+        render(AppLanguage.ES, 1.3f)
+        tab("Sacramento")
+        compose.onNodeWithTag("confession_guide").performScrollTo().assertIsDisplayed()
+        assertTabLabelComplete("Sacramento")
+        capture("360_130_sacrament")
+    }
+
     companion object {
         @JvmStatic @ParameterizedRobolectricTestRunner.Parameters(name="{0}, dark={1}")
         fun modes()=DesignLanguage.selectable.flatMap {listOf(arrayOf<Any>(it,false),arrayOf<Any>(it,true))}

@@ -102,6 +102,7 @@ import com.example.data.repository.CatholicDataRepository
 import com.example.data.temptation.TemptationStore
 import com.example.data.temptation.TemptationEntry
 import com.example.ui.design.AppBackHandler
+import com.example.ui.design.SecureWindow
 import com.example.ui.design.AppChevron
 import com.example.ui.design.AppChip
 import com.example.ui.design.AppMenuChip
@@ -398,6 +399,7 @@ fun HabitsAndVirtuesScreen(
     var page by rememberSaveable(initialOpenTemptations) {
         mutableStateOf(if (initialOpenTemptations) HabitsPage.TEMPTATION else HabitsPage.ROOT)
     }
+    SecureWindow(enabled = page == HabitsPage.TEMPTATION)
     // Save routes and catalog keys, never catalog objects or private history.
     var sheet by rememberSaveable {
         mutableStateOf<TemptationSheet?>(if (initialOpenTemptations) when (initialTemptationEntry) {
@@ -1296,9 +1298,9 @@ private fun TemptationPage(
             }
             Text(
                 text = lang.pick3(
-                    "Anótalo solo para ti: queda en este dispositivo.",
-                    "Noted only for you: it stays on this device.",
-                    "Anotado só para si: fica neste dispositivo."
+                    "Anótalo solo para ti: queda en este dispositivo, salvo que exportes una copia de seguridad.",
+                    "Noted only for you: it stays on this device, except if you export a backup.",
+                    "Anotado só para si: fica neste dispositivo, salvo que exporte uma cópia de segurança."
                 ),
                 style = styles.footnote,
                 color = p.textSecondary,

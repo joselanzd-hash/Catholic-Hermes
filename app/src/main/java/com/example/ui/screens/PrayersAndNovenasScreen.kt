@@ -496,7 +496,7 @@ fun PrayersAndNovenasScreen(
             Spacer(Modifier.height(spacing.cardGap))
             com.example.ui.design.AppListGroup(Modifier.testTag("pray_other_chaplets")) {
                 com.example.ui.design.AppListRow(
-                    currentLanguage.pick("Otras coronillas", "Other chaplets", "Outras coroinhas"),
+                    currentLanguage.pick("Otras coronillas", "Other chaplets", "Outros terços"),
                     subtitle = currentLanguage.pick("Con hilo de cuentas, voces y guía paso a paso", "With a string of beads, voices and a step-by-step guide", "Com fio de contas, vozes e guia passo a passo"),
                     leadingIcon = com.example.ui.design.AppIcons.pair(com.example.ui.design.AppIconSlot.ROSARY).first,
                     onClick = onOpenOtherChaplets,

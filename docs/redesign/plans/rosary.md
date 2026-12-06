@@ -67,7 +67,7 @@ Previous / Next step; play/pause narration; tap a bead to go to its first step; 
 - There is no auto-advance. Keep it that way. A "hands-free" mode is an owner decision and is out of scope.
 
 ### Divine Mercy differences
-- No mysteries picker. Painting `divine_mercy.jpg`. Title "Coronilla / Chaplet / Coroinha". The rail has 2 small pendant beads, not 3. Steps are 68.
+- No mysteries picker. Painting `divine_mercy.jpg`. Title "Coronilla / Chaplet / Terço". The rail has 2 small pendant beads, not 3. Steps are 68.
 - 50 of the 68 steps are the 2-line "Por su dolorosa Pasión", so the layout must not look empty.
 - Faustina quote card ("A las tres de la tarde…", Diario de Santa Faustina). Section list "Pasos de la coronilla".
 
@@ -144,7 +144,7 @@ y799 └────────────────────────
 ### Top control
 - A glass `SegmentedControl` (compact, content-hugging, centred, 36dp visual / 44dp hit).
 - Labels: ES "Santo Rosario | Divina Misericordia", EN "The Holy Rosary | Divine Mercy" (test), PT "Santo Terço | Divina Misericórdia".
-- If the measured width exceeds the space (320dp, 1.3×), it falls back to "Rosario | Coronilla" / "Terço | Coroinha". EN keeps the full labels at the test widths.
+- If the measured width exceeds the space (320dp, 1.3×), it falls back to "Rosario | Coronilla" / "Terço | Coronilla". EN keeps the full labels at the test widths.
 - No other button at the top. A tab root has no back button.
 
 ### Label group (in the mist, bottom-start, 20dp gutter)

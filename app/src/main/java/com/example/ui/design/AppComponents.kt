@@ -52,11 +52,35 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.window.DialogWindowProvider
+import androidx.compose.runtime.DisposableEffect
+import android.app.Activity
+import android.view.WindowManager
 import androidx.compose.ui.unit.Dp
 import com.example.R
 import com.example.ui.theme.DesignLanguage
 import com.example.ui.theme.LocalAppDesign
+
+/**
+ * Turns on the OS screen-capture protection for the window that owns [view]
+ * while [enabled]. Used for screens that hold personal data (Confession and
+ * the temptation register), matching the backup sheet's dialog protection.
+ */
+@Composable
+fun SecureWindow(enabled: Boolean) {
+    val view = LocalView.current
+    DisposableEffect(view, enabled) {
+        val activity = view.context as? Activity
+        val window = activity?.window ?: (view.parent as? DialogWindowProvider)?.window
+        val wasSecure = window?.attributes?.flags?.and(WindowManager.LayoutParams.FLAG_SECURE) != 0
+        if (enabled) window?.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        onDispose {
+            if (enabled && !wasSecure) window?.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        }
+    }
+}
 
 /**
  * Shared kit with complete identity-driven geometry, type, material and chrome.
@@ -215,8 +239,9 @@ fun AppSegmentedTabs(
     optionDescriptions: List<String?> = emptyList(),
     // Shorter words for the same options, used only when the full ones cannot share the track; each
     // segment's accessible name stays the full option.
-    compactOptions: List<String> = emptyList()
-) = appKit().SegmentedTabs(options, selectedIndex, onSelect, modifier, optionTags, optionDescriptions, compactOptions)
+    compactOptions: List<String> = emptyList(),
+    allowTwoLines: Boolean = false
+) = appKit().SegmentedTabs(options, selectedIndex, onSelect, modifier, optionTags, optionDescriptions, compactOptions, allowTwoLines)
 
 @Composable
 fun AppChip(

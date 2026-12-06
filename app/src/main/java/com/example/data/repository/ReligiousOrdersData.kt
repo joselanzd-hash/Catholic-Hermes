@@ -644,7 +644,7 @@ object ReligiousOrdersData {
     val offices: List<ChurchOffice> = listOf(
     ChurchOffice(
         id = "office_monaguillo",
-        name = LocalizedText("Monaguillo", "Altar Server", "Coroinha"),
+        name = LocalizedText("Monaguillo", "Altar Server", "Servidor de altar"),
         description = LocalizedText(
             "Ayuda al sacerdote en la Misa, preparando el altar, la liturgia de la Palabra y la Eucaristía, y aprendiendo la oración y las rúbricas por la práctica. Se llega por invitación y formación en la propia parroquia o escuela, tras el Bautismo y normalmente tras la Primera Comunión o la catequesis. No se requiere ordenación sagrada, celibato ni formación de seminario, sino vida de gracia, piedad y puntualidad. Su servicio es una escuela de fe que a menudo despierta la vocación al sacerdocio.",
             "He assists the priest at Mass, preparing the altar and serving in the Liturgy of the Word and the Eucharist, while learning prayer and the rubrics through practice. He is chosen by invitation and training in his own parish or school, after Baptism and usually after First Communion or catechesis. No sacred ordination, celibacy, or seminary formation is required, but a life of grace, piety, and punctuality is. His service is a school of faith that often awakens a vocation to the priesthood.",

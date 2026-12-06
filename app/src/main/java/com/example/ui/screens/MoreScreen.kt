@@ -109,7 +109,7 @@ private val StudyTags = listOf(
     "nav_catechism", "nav_study_doctrine", "nav_study_mary_jesus",
     "nav_study_history", "nav_questions", "nav_study_orders"
 )
-private val InnerLifeTags = listOf("nav_my_path")
+private val InnerLifeTags = listOf("nav_confession")
 private val ChurchTodayTags = listOf("nav_parishes", "nav_pilgrimage", "nav_churches_news")
 private val SettingsTags = listOf("app_bar_theme_button", "font_settings_button", "settings_welcome_profile", "backup_entry", "app_update_entry", "error_report_entry", "calendar_rules_settings", "app_bar_lang_button", "preferences_recovery_settings")
 
@@ -152,13 +152,20 @@ fun MoreScreen(
     val byTag = all.associateBy { it.tag }
     val search = byTag["nav_search"]
     val known = (StudyTags + InnerLifeTags + ChurchTodayTags + SettingsTags + "nav_search").toSet()
-    val study = StudyTags.mapNotNull { byTag[it] }
-    val innerLife = InnerLifeTags.mapNotNull { byTag[it] }
-    val churchToday = ChurchTodayTags.mapNotNull { byTag[it] }
-    val settings = SettingsTags.mapNotNull { byTag[it] }
-    val leftovers = sections
-        .map { s -> s.copy(entries = s.entries.filter { it.tag !in known }) }
-        .filter { it.entries.isNotEmpty() }
+        val study = StudyTags.mapNotNull { byTag[it] }
+        val innerLife = InnerLifeTags.mapNotNull { byTag[it] }
+        val discoverExtra = listOfNotNull(byTag["nav_saints"])
+        val churchToday = ChurchTodayTags.mapNotNull { byTag[it] }
+        val settings = SettingsTags.mapNotNull { byTag[it] }
+        val readMoreTags = setOf("nav_plans", "nav_scripture_study")
+        val readMore = readMoreTags.mapNotNull { byTag[it] }
+        // Entries that have a home in a dedicated group above must not be treated as
+        // ungrouped leftovers, or they would be shown twice (or, in portrait, not at all).
+        val routedLeftoverTags = readMoreTags + "nav_saints"
+        val leftovers = sections
+            .map { s -> s.copy(entries = s.entries.filter { it.tag !in known }) }
+            .filter { it.entries.isNotEmpty() }
+        val remainingLeftovers = leftovers.flatMap { it.entries }.filter { it.tag !in routedLeftoverTags }
 
     var showCredits by remember { mutableStateOf(false) }
     val creditCount = remember { ImageCredits.count(context) }
@@ -194,14 +201,15 @@ fun MoreScreen(
     val modeFallback = if (design.isDark) pick("Oscuro", "Dark", "Escuro") else pick("Claro", "Light", "Claro")
 
     if (appIsLandscapePhone()) {
-        val readMoreTags = setOf("nav_plans", "nav_scripture_study")
-        val readMore = leftovers.flatMap { it.entries }.filter { it.tag in readMoreTags }
-        val groups = listOf(
-            pick("Descubre", "Discover", "Descubra") to study,
-            pick("Leer más", "Read more", "Ler mais") to readMore,
-            pick("Iglesia cerca de ti", "Church near you", "Igreja perto de você") to churchToday,
-            pick("Ajustes", "Settings", "Ajustes") to (settings + information)
-        ).filter { it.second.isNotEmpty() }.map { it.first to it.second } + leftovers.map { it.title to it.entries }
+            val groups = listOf(
+                pick("Descubre", "Discover", "Descubra") to study,
+                pick("Santos", "Saints", "Santos") to discoverExtra,
+                pick("Leer más", "Read more", "Ler mais") to readMore,
+                pick("Vida interior", "Inner life", "Vida interior") to innerLife,
+                pick("Iglesia cerca de ti", "Church near you", "Igreja perto de você") to churchToday,
+                pick("Ajustes", "Settings", "Ajustes") to (settings + information),
+                pick("Otros", "More", "Outros") to remainingLeftovers
+            ).filter { it.second.isNotEmpty() }.map { it.first to it.second }
         val twoColumns = appWindowSize().width >= 891.dp
         AppPageLayout(
             kind = AppPageKind.Hub,
@@ -305,11 +313,17 @@ fun MoreScreen(
                 )
             }
         }
-        val readMoreTags = setOf("nav_plans", "nav_scripture_study")
-        val readMore = leftovers.flatMap { it.entries }.filter { it.tag in readMoreTags }
+        if (discoverExtra.isNotEmpty()) {
+            header("santos", pick("Santos", "Saints", "Santos"))
+            item(key = "more_santos") { EntryGroup(discoverExtra, currentLanguage, modeFallback) }
+        }
         if (readMore.isNotEmpty()) {
             header("read_more", pick("Leer más", "Read more", "Ler mais"))
             item(key = "more_read_more") { EntryGroup(readMore, currentLanguage, modeFallback) }
+        }
+        if (innerLife.isNotEmpty()) {
+            header("inner_life", pick("Vida interior", "Inner life", "Vida interior"))
+            item(key = "more_inner_life") { EntryGroup(innerLife, currentLanguage, modeFallback) }
         }
         if (churchToday.isNotEmpty()) {
             header("church_near", pick("Iglesia cerca de ti", "Church near you", "Igreja perto de você"))
@@ -318,6 +332,10 @@ fun MoreScreen(
         header("settings", pick("Ajustes", "Settings", "Ajustes"))
         item(key = "more_settings") {
             EntryGroup(settings + information, currentLanguage, modeFallback)
+        }
+        if (remainingLeftovers.isNotEmpty()) {
+            header("others", pick("Otros", "More", "Outros"))
+            item(key = "more_others") { EntryGroup(remainingLeftovers, currentLanguage, modeFallback) }
         }
         item(key = "more_footer") {
             Text(

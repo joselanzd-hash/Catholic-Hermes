@@ -280,14 +280,31 @@ fun RemindersScreen(
     val summary = when {
         readFailure -> lang.pick3("Recordatorios no disponibles", "Reminders unavailable", "Lembretes indisponíveis")
         enabledCount == null -> null
-        enabledCount == 0 -> lang.pick3("Ningún recordatorio activo", "No reminders on", "Nenhum lembrete ativo")
+        enabledCount == 0 -> {
+            val zero = lang.pick3("Ningún recordatorio activo", "No reminders on", "Nenhum lembrete ativo")
+            if (notificationGranted) zero else lang.pick3(
+                "Ningún recordatorio programado", "No reminders scheduled", "Nenhum lembrete agendado"
+            )
+        }
         else -> {
             val active = lang.pick3(
                 if (enabledCount == 1) "1 activo" else "$enabledCount activos",
                 "$enabledCount on",
                 if (enabledCount == 1) "1 ativo" else "$enabledCount ativos"
             )
-            if (next != null) {
+            if (!notificationGranted) {
+                val scheduled = lang.pick3(
+                    if (enabledCount == 1) "1 programado" else "$enabledCount programados",
+                    if (enabledCount == 1) "1 scheduled" else "$enabledCount scheduled",
+                    if (enabledCount == 1) "1 agendado" else "$enabledCount agendados"
+                )
+                val prompt = lang.pick3(
+                    if (enabledCount == 1) "actívalo para que suene" else "actívalos para que suenen",
+                    if (enabledCount == 1) "turn it on to sound" else "turn them on to sound",
+                    if (enabledCount == 1) "ative-o para que soe" else "ative-os para que soem"
+                )
+                "$scheduled · $prompt"
+            } else if (next != null) {
                 val (r, t) = next
                 "$active · " + lang.pick3("Próximo: ", "Next: ", "Próximo: ") +
                     shortTitle(r, languageCode) + ", " + clock(t.hour, t.minute, is24h, lang)

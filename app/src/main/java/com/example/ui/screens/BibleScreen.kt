@@ -2739,25 +2739,13 @@ private fun VersionsView(
     val insets = appScreenInsets()
     val title = currentLanguage.pick("Versiones", "Versions", "Versões")
     AppBackHandler(onBack = onBack)
-    AppInlineTitle(title)
 
     LazyColumn(
         Modifier.fillMaxSize().testTag("bible_versions_screen"),
-        contentPadding = PaddingValues(top = insets.calculateTopPadding(), bottom = insets.calculateBottomPadding() + 32.dp)
+        contentPadding = PaddingValues(bottom = insets.calculateBottomPadding() + 32.dp)
     ) {
-        item(key = "versions_title") {
-            Column(Modifier.padding(horizontal = design.spacing.gutter).padding(top = 8.dp, bottom = 16.dp)) {
-                Text(title, style = styles.title1, color = p.textPrimary, modifier = Modifier.semantics { heading() })
-                Spacer(Modifier.height(8.dp))
-                Text(
-                    currentLanguage.pick(
-                        "Diez Biblias católicas (73 libros), incluidas en la app y disponibles sin conexión.",
-                        "Ten Catholic Bibles (73 books), included in the app and available offline.",
-                        "Dez Bíblias católicas (73 livros), incluídas no app e disponíveis offline."
-                    ),
-                    style = styles.callout, color = p.textSecondary
-                )
-            }
+        item(key = "header") {
+            AppDetailHeader(title = title, assetPath = "heroes/lumen/bible.jpg", titleTag = "versions_title")
         }
         if (catalog != null) item(key = "editions") {
             BibleEditionChooser(catalog, currentLanguage, activeEditionId, defaults, onSelectEdition, onSetDefault)

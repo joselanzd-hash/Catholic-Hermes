@@ -49,7 +49,7 @@ class RosaryLandscapeScreenshotTest(private val identity: DesignLanguage, privat
                 instructionsOn = System.getProperty("shots.ime") == "guide", mysterySelection = MysterySelection.Picked(RosaryMysteryType.JOYFUL)), RosaryMysteryType.JOYFUL)
             compose.runOnUiThread { compose.activity.setContent { resource.Content(AppDestination.ROSARY, identity, scale, dark, System.getProperty("shots.opaque") == "true") } }; compose.waitForIdle()
             compose.runOnUiThread { LandscapeInsetsHarness.dispatch(compose.activity, h, cutout = cut, navbar = nav) }; compose.waitForIdle()
-            if (devotion == 1) compose.onNodeWithText(when(lang) { AppLanguage.ES -> "Coronilla"; AppLanguage.EN -> "Chaplet"; AppLanguage.PT -> "Coroinha" }).performClick()
+            if (devotion == 1) compose.onNodeWithText(when(lang) { AppLanguage.ES -> "Coronilla"; AppLanguage.EN -> "Chaplet"; AppLanguage.PT -> "Terço" }).performClick()
             val state = System.getProperty("shots.ime")
             when (state) {
                 "options" -> compose.onNodeWithTag("rosary_options_button").performClick()

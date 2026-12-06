@@ -76,7 +76,7 @@ class T071RosaryShotsTest {
                 compose.onNodeWithTag(if (revision2) "rosary_image_credit" else "rosary_hero_photo", useUnmergedTree = true).performScrollTo()
                 shot("rosario_arte")
             }
-            val mercyLabel = when (lang) { AppLanguage.ES -> "Coronilla"; AppLanguage.EN -> "Chaplet"; AppLanguage.PT -> "Coroinha" }
+            val mercyLabel = when (lang) { AppLanguage.ES -> "Coronilla"; AppLanguage.EN -> "Chaplet"; AppLanguage.PT -> "Terço" }
             // Invoke the actual tab action, not a pixel tap potentially covered by the
             // compact header after a programmatic scroll on the narrow viewport.
             val mercyTab = compose.onNode(hasText(mercyLabel) and hasClickAction())
