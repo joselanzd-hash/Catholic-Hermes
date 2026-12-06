@@ -1,0 +1,19 @@
+{
+  "simulated": {
+    "ok": false,
+    "reason": "NO_PARAGRAPHS"
+  },
+  "simulatedStyle": 0,
+  "extraFixtures": [
+    {
+      "reason": "SELECTOR_EMPTY",
+      "styleCount": 0,
+      "restored": true
+    },
+    {
+      "reason": "TEXT_HIDDEN",
+      "styleCount": 0,
+      "restored": true
+    }
+  ]
+}

@@ -1,0 +1,679 @@
+{
+  "colors": {
+    "day": {
+      "canvas": "#FCFAF6",
+      "text": "#0C2848",
+      "link": "#8A5E14"
+    },
+    "night": {
+      "canvas": "#0E1A2B",
+      "text": "#EDE6D8",
+      "link": "#E3B65A"
+    }
+  },
+  "contrasts": {
+    "day": {
+      "text": 14.26,
+      "link": 5.46
+    },
+    "night": {
+      "text": 14.08,
+      "link": 9.24
+    }
+  },
+  "simulated": {
+    "ok": false,
+    "reason": "NO_PARAGRAPHS"
+  },
+  "simulatedStyle": 0,
+  "results": [
+    {
+      "lang": "es",
+      "page": "prologue_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/prologue_sp.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "prologue_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/prologue_sp.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "prologue_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/prologue_sp.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "prologue_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/prologue_sp.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p122a3p3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a3p3_sp.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p122a3p3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a3p3_sp.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p122a3p3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a3p3_sp.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p122a3p3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a3p3_sp.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p2s2_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2_sp.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p2s2_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2_sp.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p2s2_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2_sp.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p2s2_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2_sp.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p3s2_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p3s2_sp.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p3s2_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p3s2_sp.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p3s2_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p3s2_sp.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p3s2_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p3s2_sp.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p4s1c3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p4s1c3_sp.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p4s1c3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p4s1c3_sp.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p4s1c3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p4s1c3_sp.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p4s1c3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p4s1c3_sp.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p2s2c1a3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p2s2c1a3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p2s2c1a3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "es",
+      "page": "p2s2c1a3_sp.html",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P2.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P2.HTM",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P2.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P2.HTM",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P2.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P2.HTM",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P2.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P2.HTM",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P1L.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P1L.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P1L.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P1L.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P3E.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P3E.HTM",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P3E.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P3E.HTM",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P3E.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P3E.HTM",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P3E.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P3E.HTM",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P78.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P78.HTM",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P78.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P78.HTM",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P78.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P78.HTM",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P78.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P78.HTM",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P9J.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P9J.HTM",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P9J.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P9J.HTM",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P9J.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P9J.HTM",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P9J.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P9J.HTM",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P2A.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P2A.HTM",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P2A.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P2A.HTM",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P2A.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P2A.HTM",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "en",
+      "page": "__P2A.HTM",
+      "url": "https://www.vatican.va/archive/ENG0015/__P2A.HTM",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "prologo%201-25_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/prologo%201-25_po.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "prologo%201-25_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/prologo%201-25_po.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "prologo%201-25_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/prologo%201-25_po.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "prologo%201-25_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/prologo%201-25_po.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p1s2cap2_422-682_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p1s2cap2_422-682_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p1s2cap2_422-682_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p1s2cap2_422-682_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p2s2cap1_1210-1419_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p2s2cap1_1210-1419_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p2s2cap1_1210-1419_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p2s2cap1_1210-1419_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p3s2-intr_2052-2082_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s2-intr_2052-2082_po.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p3s2-intr_2052-2082_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s2-intr_2052-2082_po.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p3s2-intr_2052-2082_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s2-intr_2052-2082_po.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p3s2-intr_2052-2082_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p3s2-intr_2052-2082_po.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p4s1cap3_2697-2758_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p4s1cap3_2697-2758_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p4s1cap3_2697-2758_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p4s1cap3_2697-2758_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p1s2cap3_683-1065_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html",
+      "mode": "day",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p1s2cap3_683-1065_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html",
+      "mode": "day",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p1s2cap3_683-1065_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html",
+      "mode": "night",
+      "scale": 100,
+      "ok": true,
+      "reason": null
+    },
+    {
+      "lang": "pt",
+      "page": "p1s2cap3_683-1065_po.html",
+      "url": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html",
+      "mode": "night",
+      "scale": 130,
+      "ok": true,
+      "reason": null
+    }
+  ]
+}
