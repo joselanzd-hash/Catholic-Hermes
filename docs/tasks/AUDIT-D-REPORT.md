@@ -27,3 +27,19 @@ Alcance: solo lectura. No se modificó código ni contenido de la app. Los scrip
 | D1-07 | M | `assets/novenas/provenance/new-c.json` — PDF de Aparecida | Error de red/DNS; no verificable | `ceparms.xaverianos.org/images/PDF/Novena-de-Nossa-Senhora-aparecida.pdf` → fallo de conexión | Reintentar/ buscar copia en Web Archive; anotar si no resuelve |
 
 **Sin fallos de enlace en:** 407 Commons (incluidas las de `Ca' Rezzonico` e `Inca's`, que salieron 404 por una URL truncada con apóstrofo en el primer barrido y correctas al rehacer la extracción), 17 vatican.va concretas, 24 upload.wikimedia.org y el resto de dominios.
+
+## 2. Referencias bíblicas
+
+**Recuento:** 1.468 apariciones / 1.398 únicas · **0 inválidas**.
+
+Los 13 casos que el primer parser marcó no son citas bíblicas inválidas:
+
+| Caso | Resolución |
+|---|---|
+| `Judas 3` (deeper-a, item 44) | `Judas 1:3` por convención de un solo capítulo; válido |
+| `Primera carta a los corintios 44` (2 apariciones) | Es **1 Clemente 44**, no 1 Corintios; 1 Corintios no está en esa cita |
+| `Homilías sobre Mateo 50,4` (6 apariciones) | Homilía 50, punto 4 de Juan Crisóstomo, no Mateo 50:4 |
+| `Homilías sobre Mateo 72,3` (4 apariciones) | Homilía 72, punto 3 |
+| `Homilías sobre Mateo 72,1` (2 apariciones) | Homilía 72, punto 1 |
+
+Se comprobaron también `Ps 119:89-176`, `Gen 3:15`, `Ex 19:1-20:17`, `Is 52:13-53:12`, `Lc 24:44-49` y los rangos de varias capas; todas resolvieron dentro de `bible_es.json`. No se detectaron capítulo/versículo fuera de rango ni libro inexistente.
