@@ -59,3 +59,13 @@ Se comprobaron también `Ps 119:89-176`, `Gen 3:15`, `Ex 19:1-20:17`, `Is 52:13-
 | D4-03 | — | `AppUpdateSheet.kt` — espacio antes de `y` tras `${mb(…)}` | Falso positivo del detector | `'Libre unos ${mb(…)} y vuelve…'` | No tocar |
 
 Los 111 puntos finales cortos son oraciones/label con punto, no títulos; no hay títulos con punto final. No hay `values-en`: el inglés está en `values` por defecto, y ES/PT tienen sus propios `widget_strings`.
+
+## 5. Duplicados
+
+**Recuento:** 668 títulos/keys · **0 duplicados reales**. Las coincidencias exactas son la misma novena en ES/PT o la misma entry en `details` y `text-overrides` (no son devociones duplicadas). Tres pares casi idénticos (≥0.92) son distinciones legítimas:
+
+| Par | Por qué no es duplicado |
+|---|---|
+| `Novena a Nuestra Señora de las Gracias` / `… de la Altagracia` | dos devociones distintas |
+| `São Mateus Apóstolo` / `São Matias Apóstol` | grafías de dos santos distintos |
+| `Holy Name of Jesus Novena` / `Holy Face of Jesus Novena` | dos misterios/devociones distintas |
