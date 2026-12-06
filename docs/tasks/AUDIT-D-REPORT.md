@@ -69,3 +69,11 @@ Los 111 puntos finales cortos son oraciones/label con punto, no títulos; no hay
 | `Novena a Nuestra Señora de las Gracias` / `… de la Altagracia` | dos devociones distintas |
 | `São Mateus Apóstolo` / `São Matias Apóstol` | grafías de dos santos distintos |
 | `Holy Name of Jesus Novena` / `Holy Face of Jesus Novena` | dos misterios/devociones distintas |
+
+## 6. Ids y nombres con erratas
+
+| id | Gravedad | Archivo y clave | Problema | Evidencia | Propuesta |
+|---|---|---|---|---|---|
+| D6-01 | L | `novenas/index.json` — `novena-al-santo-nino-de-atocha` | Título con mayúsculas raras en las tres lenguas: «Novena Al Niño De Atocha» | `title.es/en/pt` | `Novena al Niño de Atocha` |
+| D6-02 | M (a revisar) | `novenas/index.json` — `novena-de-alguinaldos` | El id no coincide con el artículo del título («Novena de Aguinaldos»); posible faltante de «los» o distinto id canónico | `id=novena-de-alguinaldos`, `title.es='Novena de Aguinaldos'` | Confirmar convención; no cambiar id sin coordinar |
+| D6-03 | L | `novenas/index.json` — `novena-al-espiritu-santo-pentecostes` | El id mezcla «Espíritu Santo» y «Pentecostés»; el título ES sí, EN/PT añaden subtítulo | `title.es='Novena al Espíritu Santo Pentecostés'` | No es errata grave; revisar si el id debe ser `...-pentecostes` |
