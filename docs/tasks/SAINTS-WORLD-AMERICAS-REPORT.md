@@ -66,3 +66,25 @@ Decisiones de fuentes: el calendario de la [CNBB](https://www.cnbb.org.br/missal
 Validación oficial sin modificar el validador: 22 entradas, 0 errores, 5 avisos (entrega parcial, dominio causesanti.va de Solano, tres falsos positivos por el nombre religioso de Madre Paulina, que no es Teresa de Ávila, Teresa de Lisieux ni la celebración del Nombre de Jesús). Comprobación independiente: 66 biografías, 130–169 palabras, fechas válidas, claves únicas sin colisiones con catálogos trimestrales ni AAO. Sin Gradle ni pruebas Android por tratarse solo de datos.
 
 Pendientes: nueve fichas de México, Paraguay/Río de la Plata, Norteamérica y Hawái. No es entrega final. La integración y las imágenes siguen reservadas al coordinador y Hermes.
+
+## Entrega final · 31 fichas (6-dic-2026)
+
+Lote completo conforme a SAINTS-WORLD-PLAN: 31 fichas (22 Américas, 5 Brasil, 2 Europa y 2 Oceanía), 93 biografías originales ES/EN/PT. Se conserva el orden de la entrega parcial 2 (2228e84f) y se añaden las nueve fichas restantes.
+
+| Santo | Fecha utilizada | Canonización | Fuente de la observancia |
+|---|---|---|---|
+| José Sánchez del Río | 10 feb | Francisco, 16 oct 2016 | Iglesia local de México; Dicasterio: 20 nov |
+| Rafael Guízar y Valencia | 24 oct | Benedicto XVI, 15 oct 2006 | Fiesta patronal en Xalapa; Dicasterio: 6 jun |
+| José María de Yermo y Parres | 19 sep | Juan Pablo II, 21 may 2000 | Diócesis de Tenancingo; Dicasterio: 20 sep |
+| Roque González, Alonso Rodríguez y Juan del Castillo | 15 nov | Juan Pablo II, 16 may 1988 | Paraguay; Brasil: 19 nov |
+| Kateri Tekakwitha | 14 jul | Benedicto XVI, 21 oct 2012 | USCCB; Dicasterio: 17 abr |
+| Isabel Ana Seton | 4 ene | Pablo VI, 14 sep 1975 | USCCB |
+| Junípero Serra | 1 jul | Francisco, 23 sep 2015 | USCCB, memoria facultativa; Dicasterio: 28 ago |
+| Damián de Molokai | 10 may | Benedicto XVI, 11 oct 2009 | USCCB, memoria facultativa; Dicasterio: 15 abr |
+| Mariana Cope | 23 ene | Benedicto XVI, 21 oct 2012 | USCCB, memoria facultativa; Dicasterio: 9 ago |
+
+Las fuentes de canonización y biografía, con sus URL específicas, están en cada ficha. Las fechas de Norteamérica/Hawái se toman del calendario propio de Estados Unidos (USCCB); no se presume que el rango diocesano de Honolulu sea el mismo. Para Roque se usa la celebración paraguaya, y se explicita la brasileña. Las dos fichas hawaianas llevan región oceania según el plan. No se duplica a Juan Diego. Para Serra se contextualiza la misión en la colonización española sin ignorar sus consecuencias indígenas.
+
+Validación final: validador oficial sin --partial, **31 entradas, 0 errores, 14 avisos**. Uno es la excepción de fuente histórica de Francisco Solano (Dicasterio, no se localizó la bula de 1726 en vatican.va); tres corresponden a la similitud del nombre religioso de Madre Paulina con celebraciones de Teresa de Ávila, Teresa de Lisieux y el Nombre de Jesús; diez a la expresión genérica «and companions» en Roque González frente a otros grupos de mártires. Se revisaron las identidades y no son duplicados. No se cambia el validador para ocultar los avisos.
+
+Control independiente: 31 claves únicas, sin colisiones con los cuatro trimestres ni AAO; 93 biografías, 130–169 palabras; fechas de calendario válidas; cada canonización está incluida entre las 2–5 fuentes; ninguna cita ni patronazgo sin documentación. Sin Gradle ni testDebugUnitTest: solo contenido. Las fechas de la CNBB no presuponen un rango que la página no especifica. Las entregas parciales anteriores se conservan como historial; las tareas pendientes allí enumeradas quedan completadas en este lote. Integración de SaintsFiles, UI e imágenes a cargo del coordinador y Hermes.
