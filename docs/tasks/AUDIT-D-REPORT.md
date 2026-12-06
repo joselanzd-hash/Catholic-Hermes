@@ -77,3 +77,40 @@ Los 111 puntos finales cortos son oraciones/label con punto, no títulos; no hay
 | D6-01 | L | `novenas/index.json` — `novena-al-santo-nino-de-atocha` | Título con mayúsculas raras en las tres lenguas: «Novena Al Niño De Atocha» | `title.es/en/pt` | `Novena al Niño de Atocha` |
 | D6-02 | M (a revisar) | `novenas/index.json` — `novena-de-alguinaldos` | El id no coincide con el artículo del título («Novena de Aguinaldos»); posible faltante de «los» o distinto id canónico | `id=novena-de-alguinaldos`, `title.es='Novena de Aguinaldos'` | Confirmar convención; no cambiar id sin coordinar |
 | D6-03 | L | `novenas/index.json` — `novena-al-espiritu-santo-pentecostes` | El id mezcla «Espíritu Santo» y «Pentecostés»; el título ES sí, EN/PT añaden subtítulo | `title.es='Novena al Espíritu Santo Pentecostés'` | No es errata grave; revisar si el id debe ser `...-pentecostes` |
+
+## 7. Imágenes
+
+**Recuento:** 533 imágenes en 9 carpetas · 43.3 MB en total · **0 imágenes ilegibles** · **0 con lado >1600 px**.
+
+**20 más pesadas (bytes / px):**
+
+| Archivo | Bytes | Dimensión |
+|---|---:|---|
+| `heroes/lumen/begin.jpg` | 364.019 | 1080×1350 |
+| `heroes/lumen/history.jpg` | 336.578 | 1077×1400 |
+| `heroes/mysteries/glorious_5_coronation.jpg` | 331.310 | 1052×1400 |
+| `heroes/mary_statue.jpg` | 314.241 | 960×1411 |
+| `heroes/lumen/saints.jpg` | 285.291 | 1080×1181 |
+| `chaplets/images/fe-coronilla.jpg` | 283.881 | 905×900 |
+| `heroes/lumen/john.jpg` | 271.968 | 1080×1436 |
+| `devotions/images/cristo_de_medinaceli.jpg` | 269.406 | 730×1000 |
+| `heroes/cathedral_dome.jpg` | 269.323 | 960×703 |
+| `heroes/viacrucis/station_07.jpg` | 268.198 | 801×860 |
+| `heroes/viacrucis/station_14.jpg` | 268.017 | 768×830 |
+| `heroes/viacrucis/station_02.jpg` | 266.553 | 793×800 |
+| `heroes/viacrucis/station_08.jpg` | 266.082 | 724×860 |
+| `heroes/viacrucis/station_03.jpg` | 265.121 | 854×860 |
+| `heroes/viacrucis/station_09.jpg` | 264.719 | 774×890 |
+| `heroes/viacrucis/station_11.jpg` | 264.238 | 724×830 |
+| `heroes/viacrucis/station_06.jpg` | 263.397 | 802×830 |
+| `heroes/mysteries/sorrowful_4_carrying.jpg` | 262.822 | 1001×1400 |
+| `heroes/viacrucis/station_12.jpg` | 261.856 | 704×830 |
+| `heroes/mysteries/luminous_1_baptism.jpg` | 261.676 | 975×1400 |
+
+**Sin entrada en `credits.json`:** 110 imágenes.
+- `orders`: 37 de 97 (ids como `salesianos-sdb`, `opus-dei`, `jesuitas-sj`, `adoratrices-asc`).
+- `heroes/lumen`: 24; `heroes/mysteries`: 21; `heroes/viacrucis`: 14; `heroes`: 8 — **no existe `credits.json` en esas carpetas**.
+- `brand`: 6 (logos/banners) — tampoco hay `credits.json`.
+- `saints/images` (215), `devotions/images` (93) y `chaplets/images` (55): todas con entrada.
+
+No se detectaron imágenes de más de 1600 px; la más grande es 1436 px de alto (`heroes/lumen/john.jpg`).
