@@ -47,3 +47,15 @@ Se comprobaron también `Ps 119:89-176`, `Gen 3:15`, `Ex 19:1-20:17`, `Is 52:13-
 ## 3. Referencias del Catecismo
 
 **Recuento en `app/src/main`:** 1.533 apariciones / 403 números distintos; **0 fuera de 1–2865**. En tests hay 9 apariciones, incluido el `CIC 9999` intencional de `GlobalSearchIndexTest.kt` como caso negativo; en informes/docs hay 368 apariciones, también con ese 9999 falso. Sin problemas en contenido.
+
+## 4. Ortografía y erratas de interfaz
+
+**Recuento:** 1.035 `pick` + 159 cadenas de widget = 1.194. **0 erratas evidentes, 0 palabras repetidas, 0 comillas mixtas, 0 dobles puntos/comas.** Se detectan 3 tipos de ruido de falso positivo:
+
+| id | Gravedad | Archivo y clave | Problema | Evidencia | Propuesta |
+|---|---|---|---|---|---|
+| D4-01 | L | `res/values*/widget_strings.xml` — `widget_clock_temperature` | Espacio doble en el formato de temperatura | `'%1$s  %2$d%3$s'` en values, values-es y values-pt | Confirmar si son dos espacios intencionales; si no, bajar a uno |
+| D4-02 | — | `BibleScreen.kt`, `CatechismScreen.kt`, `ChapletUi.kt`, `ScriptureStudyScreen.kt`, `SpiritualLifeScreen.kt` | Espacios finales antes de interpolación; no son errores visuales | `'Capítulo anterior: '`, `'${s.total} ${…}'` | No tocar; son placeholder |
+| D4-03 | — | `AppUpdateSheet.kt` — espacio antes de `y` tras `${mb(…)}` | Falso positivo del detector | `'Libre unos ${mb(…)} y vuelve…'` | No tocar |
+
+Los 111 puntos finales cortos son oraciones/label con punto, no títulos; no hay títulos con punto final. No hay `values-en`: el inglés está en `values` por defecto, y ES/PT tienen sus propios `widget_strings`.
