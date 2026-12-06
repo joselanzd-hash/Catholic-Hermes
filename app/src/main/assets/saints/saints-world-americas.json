@@ -97,9 +97,9 @@
     "month": 10,
     "day": 26,
     "observance": {
-      "es": "Celebración del 26 de octubre, fecha indicada por el Dicasterio de las Causas de los Santos.",
-      "en": "Celebration on 26 October, the date given by the Dicastery for the Causes of Saints.",
-      "pt": "Celebração em 26 de outubro, data indicada pelo Dicastério para as Causas dos Santos."
+      "es": "Celebración en Venezuela el 26 de octubre (fecha del Dicasterio); no es memoria universal.",
+      "en": "Celebrated in Venezuela on 26 October (Dicastery date); not a universal memorial.",
+      "pt": "Celebração na Venezuela em 26 de outubro (data do Dicastério); não é memória universal."
     },
     "canonized": {
       "year": 2025,
@@ -107,9 +107,9 @@
       "source": "https://www.vatican.va/content/leo-xiv/en/homilies/2025/documents/20251019-canonizzazioni.html"
     },
     "bio": {
-      "es": "José Gregorio Hernández Cisneros nació en Isnotú, Venezuela, en 1864. Estudió medicina en la Universidad Central de Venezuela y obtuvo su título en 1888. Después de ampliar su formación científica en Europa, regresó a su país y contribuyó a renovar la enseñanza médica mediante el estudio experimental y el trabajo de laboratorio. Combinó la investigación y la docencia con la atención personal a los enfermos.\n\nSu fe católica orientó su manera de ejercer la profesión. En especial, dedicó tiempo y recursos a pacientes que carecían de medios económicos, por lo que el pueblo lo llegó a conocer como el médico de los pobres. Exploró la posibilidad de una vocación religiosa, pero finalmente continuó su servicio como laico. Falleció en Caracas en 1919. Fue canonizado por León XIV el 19 de octubre de 2025. Su memoria propone a los profesionales de la salud una unión exigente entre competencia científica, responsabilidad ética y caridad hacia cada persona enferma.",
-      "en": "José Gregorio Hernández Cisneros was born in Isnotú, Venezuela, in 1864. He studied medicine at the Central University of Venezuela, graduating in 1888. After further scientific training in Europe, he returned home and helped modernize medical education through experimental study and laboratory work. He combined research and teaching with the personal care of patients.\n\nHis Catholic faith shaped the way he practiced medicine. In particular, he gave his time and resources to patients who lacked money, earning a reputation among the people as the doctor of the poor. He explored the possibility of religious life but ultimately continued serving as a layman. He died in Caracas in 1919. Leo XIV canonized him on 19 October 2025. His life presents health professionals with a demanding example of how scientific competence, ethical responsibility and charity can belong together. The person seeking care must never be reduced to a medical case or to an ability to pay.",
-      "pt": "José Gregório Hernández Cisneros nasceu em Isnotú, na Venezuela, em 1864. Estudou medicina na Universidade Central da Venezuela e concluiu o curso em 1888. Depois de aprofundar sua formação científica na Europa, regressou ao país e contribuiu para renovar o ensino médico por meio da pesquisa experimental e do trabalho de laboratório. Conciliou a docência e a investigação com a assistência direta aos enfermos.\n\nSua fé católica orientava o exercício da profissão. Dedicou tempo e recursos especialmente aos pacientes que não tinham condições financeiras, tornando-se conhecido entre o povo como o médico dos pobres. Discerniu a possibilidade da vida religiosa, mas prosseguiu sua missão como leigo. Faleceu em Caracas, em 1919. Foi canonizado por Leão XIV em 19 de outubro de 2025. Seu testemunho propõe aos profissionais da saúde uma união exigente entre competência científica, responsabilidade ética e caridade: a pessoa doente merece atenção independentemente de sua situação econômica."
+      "es": "José Gregorio Hernández Cisneros nació en Isnotú, Venezuela, en 1864. Estudió medicina en la Universidad Central de Venezuela y obtuvo su título en 1888. Después de ampliar su formación científica en Europa, regresó a su país y contribuyó a renovar la enseñanza médica mediante el estudio experimental y el trabajo de laboratorio. Combinó la investigación y la docencia con la atención personal a los enfermos.\n\nSu fe católica orientó su manera de ejercer la profesión. En especial, dedicó tiempo y recursos a pacientes que carecían de medios económicos, por lo que el pueblo lo llegó a conocer como el médico de los pobres. En 1908 ingresó en la Cartuja de Farneta, en Italia, pero nueve meses después regresó a Venezuela por motivos de salud. Finalmente continuó su servicio como laico. Falleció en Caracas en 1919. Fue canonizado por León XIV el 19 de octubre de 2025. Su memoria propone a los profesionales de la salud una unión exigente entre competencia científica, responsabilidad ética y caridad hacia cada persona enferma.",
+      "en": "José Gregorio Hernández Cisneros was born in Isnotú, Venezuela, in 1864. He studied medicine at the Central University of Venezuela, graduating in 1888. After further scientific training in Europe, he returned home and helped modernize medical education through experimental study and laboratory work. He combined research and teaching with the personal care of patients.\n\nHis Catholic faith shaped the way he practiced medicine. In particular, he gave his time and resources to patients who lacked money, earning a reputation among the people as the doctor of the poor. In 1908 he entered the Carthusian monastery of Farneta in Italy, but nine months later returned to Venezuela for health reasons. He ultimately continued serving as a layman. He died in Caracas in 1919. Leo XIV canonized him on 19 October 2025. His life presents health professionals with a demanding example of how scientific competence, ethical responsibility and charity towards each patient can belong together.",
+      "pt": "José Gregório Hernández Cisneros nasceu em Isnotú, na Venezuela, em 1864. Estudou medicina na Universidade Central da Venezuela e concluiu o curso em 1888. Depois de aprofundar sua formação científica na Europa, regressou ao país e contribuiu para renovar o ensino médico por meio da pesquisa experimental e do trabalho de laboratório. Conciliou a docência e a investigação com a assistência direta aos enfermos.\n\nSua fé católica orientava o exercício da profissão. Dedicou tempo e recursos especialmente aos pacientes que não tinham condições financeiras, tornando-se conhecido entre o povo como o médico dos pobres. Em 1908, ingressou na Cartuxa de Farneta, na Itália, mas nove meses depois voltou à Venezuela por motivos de saúde. Por fim, prosseguiu sua missão como leigo. Faleceu em Caracas, em 1919. Foi canonizado por Leão XIV em 19 de outubro de 2025. Seu testemunho propõe aos profissionais da saúde uma união exigente entre competência científica, responsabilidade ética e caridade para com cada pessoa doente."
     },
     "patronages": {
       "es": [],
@@ -139,9 +139,9 @@
     "month": 5,
     "day": 9,
     "observance": {
-      "es": "Memoria litúrgica del 9 de mayo, indicada por el Dicasterio y celebrada en Venezuela.",
-      "en": "Liturgical memorial on 9 May, given by the Dicastery and celebrated in Venezuela.",
-      "pt": "Memória litúrgica de 9 de maio, indicada pelo Dicastério e celebrada na Venezuela."
+      "es": "Memoria litúrgica del 9 de mayo, indicada por el Dicasterio y celebrada en Venezuela; no es memoria universal.",
+      "en": "Liturgical memorial on 9 May, given by the Dicastery and celebrated in Venezuela; not a universal memorial.",
+      "pt": "Memória litúrgica de 9 de maio, indicada pelo Dicastério e celebrada na Venezuela; não é memória universal."
     },
     "canonized": {
       "year": 2025,
@@ -181,9 +181,9 @@
     "month": 8,
     "day": 25,
     "observance": {
-      "es": "Memoria litúrgica del 25 de agosto según el Dicasterio de las Causas de los Santos.",
-      "en": "Liturgical memorial on 25 August according to the Dicastery for the Causes of Saints.",
-      "pt": "Memória litúrgica de 25 de agosto segundo o Dicastério para as Causas dos Santos."
+      "es": "Celebración en Ecuador el 25 de agosto (fecha del Dicasterio); no es memoria universal.",
+      "en": "Celebrated in Ecuador on 25 August (Dicastery date); not a universal memorial.",
+      "pt": "Celebração no Equador em 25 de agosto (data do Dicastério); não é memória universal."
     },
     "canonized": {
       "year": 2025,
@@ -222,14 +222,14 @@
     "month": 3,
     "day": 7,
     "observance": {
-      "es": "Celebración del 7 de marzo en Argentina, fecha indicada por el Dicasterio.",
-      "en": "Celebrated in Argentina on 7 March, the date given by the Dicastery.",
-      "pt": "Celebração de 7 de março na Argentina, data indicada pelo Dicastério."
+      "es": "Celebración del 7 de marzo en Argentina, fecha indicada por el Dicasterio; no es memoria universal.",
+      "en": "Celebrated in Argentina on 7 March, the date given by the Dicastery; not a universal memorial.",
+      "pt": "Celebração de 7 de março na Argentina, data indicada pelo Dicastério; não é memória universal."
     },
     "canonized": {
       "year": 2024,
       "pope": "Francis",
-      "source": "https://press.vatican.va/content/francesco/en/homilies/2024/documents/20240211-omelia-canonizzazione.html"
+      "source": "https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240211-omelia-canonizzazione.html"
     },
     "bio": {
       "es": "María Antonia de Paz y Figueroa nació en 1730 en el territorio que hoy pertenece a Argentina. Desde joven se familiarizó con la espiritualidad de san Ignacio de Loyola y asumió una vida de consagración laical. Cuando la expulsión de los jesuitas de los dominios de la Corona española dejó sin continuidad muchas iniciativas pastorales, decidió trabajar para que los ejercicios espirituales siguieran al alcance de los fieles.\n\nRecorrió distintas poblaciones, solicitó la colaboración de sacerdotes y organizó alojamiento y alimentos para que también las personas pobres pudieran participar en los retiros. Finalmente estableció en Buenos Aires una casa de ejercicios espirituales que prolongó su labor. Murió allí el 7 de marzo de 1799. Francisco la canonizó el 11 de febrero de 2024. Conocida afectuosamente como Mama Antula, ofrece un ejemplo de iniciativa apostólica femenina, perseverancia y colaboración eclesial: no se resignó a la desaparición de un bien espiritual que podía transformar la vida de otros.",
@@ -243,9 +243,8 @@
     },
     "quote": null,
     "sources": [
-      "https://press.vatican.va/content/francesco/en/homilies/2024/documents/20240211-omelia-canonizzazione.html",
-      "https://www.causesanti.va/it/santi-e-beati/maria-antonia-de-san-jose.html",
-      "https://obisquil.org.ar/sabado-16-de-marzo-encuentro-festivo-diocesano/"
+      "https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240211-omelia-canonizzazione.html",
+      "https://www.causesanti.va/it/santi-e-beati/maria-antonia-de-san-jose.html"
     ]
   },
   {
@@ -307,9 +306,9 @@
     "month": 8,
     "day": 18,
     "observance": {
-      "es": "Celebración del 18 de agosto en Chile, coincidente con el Día Nacional de la Solidaridad.",
-      "en": "Celebrated in Chile on 18 August, coinciding with the National Day of Solidarity.",
-      "pt": "Celebração em 18 de agosto no Chile, data do Dia Nacional da Solidariedade."
+      "es": "Celebración del 18 de agosto en Chile, coincidente con el Día Nacional de la Solidaridad; no es memoria universal.",
+      "en": "Celebrated in Chile on 18 August, coinciding with the National Day of Solidarity; not a universal memorial.",
+      "pt": "Celebração em 18 de agosto no Chile, data do Dia Nacional da Solidariedade; não é memória universal."
     },
     "canonized": {
       "year": 2005,
@@ -330,7 +329,8 @@
     "sources": [
       "https://www.vatican.va/content/benedict-xvi/en/homilies/2005/documents/hf_ben-xvi_hom_20051023_canonizations.html",
       "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20051023_cruchaga_en.html",
-      "https://www.iglesia.cl/49002-el-legado-de-alberto-hurtado-una-espiritualidad-de-la-solidaridad-desde-el-bien-comun.html"
+      "https://www.iglesia.cl/49002-el-legado-de-alberto-hurtado-una-espiritualidad-de-la-solidaridad-desde-el-bien-comun.html",
+      "https://www.iglesia.cl/795-calendario-propio-de-chile.htm"
     ]
   },
   {
@@ -416,7 +416,513 @@
       "https://www.vatican.va/content/francesco/la/apost_letters/documents/papa-francesco_lettera-ap_20130512_santa-laura-montoya-y-upegui.html",
       "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20040425_montoya_sp.html",
       "https://www.vatican.va/content/francesco/en/homilies/2013/documents/papa-francesco_20130512_omelia-canonizzazioni.html",
-      "https://mail.cec.org.co/sistema-informativo/mar-adentro-blog/nueva-edicion-del-calendario-liturgico-propio-de-colombia"
+      "https://www.cec.org.co/sistema-informativo/mar-adentro-blog/nueva-edicion-del-calendario-liturgico-propio-de-colombia"
+    ]
+  },
+  {
+    "key": "w_mariana_de_jesus_paredes",
+    "name": {
+      "es": "Mariana de Jesús Paredes",
+      "en": "Mariana of Jesus Paredes",
+      "pt": "Mariana de Jesus Paredes"
+    },
+    "region": "americas",
+    "country": {
+      "es": "Ecuador",
+      "en": "Ecuador",
+      "pt": "Equador"
+    },
+    "month": 5,
+    "day": 26,
+    "observance": {
+      "es": "Fecha del Dicasterio: 26 de mayo, en Quito (Ecuador); no es memoria universal.",
+      "en": "Dicastery date: 26 May, in Quito (Ecuador); not a universal memorial.",
+      "pt": "Data do Dicastério: 26 de maio, em Quito (Equador); não é memória universal."
+    },
+    "canonized": {
+      "year": 1950,
+      "pope": "Pius XII",
+      "source": "https://www.vatican.va/content/pius-xii/la/homilies/documents/hf_p-xii_hom_19500709_santa-de-paredes.html"
+    },
+    "bio": {
+      "es": "Mariana de Jesús Paredes nació en Quito en 1618, cuando la ciudad formaba parte de los dominios españoles en América. Desde niña quiso dedicar su existencia a Dios. Sin ingresar en un monasterio, organizó su vida en torno a la oración y a la entrega cristiana. La tradición franciscana la reconoce como terciaria. Su vocación se desarrolló en su propio ambiente familiar, en una sociedad marcada por grandes diferencias económicas y sociales.\n\nEn 1645 Quito sufrió terremotos y una epidemia. Mariana ofreció su vida a Dios por sus conciudadanos y murió aquel año, el 26 de mayo. Pío XII la canonizó el 9 de julio de 1950. La primera santa ecuatoriana es conocida como la Azucena de Quito. Su testimonio invita a vivir la consagración a Dios en medio del mundo y a hacer propias las necesidades de la comunidad.",
+      "en": "Mariana of Jesus Paredes was born in Quito in 1618, when the city belonged to the Spanish territories in the Americas. From childhood she wanted to dedicate her life to God. Without entering a monastery, she organized her days around prayer and Christian devotion. The Franciscan tradition recognizes her as a member of its Third Order. Her vocation developed within her family environment, in a society marked by considerable economic and social differences.\n\nIn 1645 Quito experienced earthquakes and an epidemic. Mariana offered her life to God for her fellow citizens and died that year, on 26 May. Pius XII canonized her on 9 July 1950. Ecuador's first canonized saint is known as the Lily of Quito. Her witness invites Christians to seek holiness amid ordinary society and to make the needs of their community a concern of their own.",
+      "pt": "Mariana de Jesus Paredes nasceu em Quito, em 1618, quando a cidade integrava os domínios espanhóis na América. Desde criança desejou dedicar sua existência a Deus. Sem ingressar num mosteiro, organizou a vida em torno da oração e da entrega cristã. A tradição franciscana a reconhece como integrante da Ordem Terceira. Sua vocação amadureceu no próprio ambiente familiar, numa sociedade marcada por grandes diferenças econômicas e sociais.\n\nEm 1645 Quito sofreu terremotos e uma epidemia. Mariana ofereceu sua vida a Deus pelos habitantes da cidade e morreu naquele ano, em 26 de maio. Pio XII a canonizou em 9 de julho de 1950. A primeira santa equatoriana é conhecida como o Lírio de Quito. Seu testemunho convida a buscar a santidade em meio à sociedade e a assumir como próprias as necessidades da comunidade em que se vive."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/pius-xii/la/homilies/documents/hf_p-xii_hom_19500709_santa-de-paredes.html",
+      "https://www.causesanti.va/it/santi-e-beati/maria-anna-di-gesu-de-paredes.html",
+      "https://www.vatican.va/content/pius-xii/es/speeches/1950/documents/hf_p-xii_spe_19500710_mariana-paredes.html"
+    ]
+  },
+  {
+    "key": "w_narcisa_de_jesus_martillo",
+    "name": {
+      "es": "Narcisa de Jesús Martillo Morán",
+      "en": "Narcisa of Jesus Martillo Morán",
+      "pt": "Narcisa de Jesus Martillo Morán"
+    },
+    "region": "americas",
+    "country": {
+      "es": "Ecuador y Perú",
+      "en": "Ecuador and Peru",
+      "pt": "Equador e Peru"
+    },
+    "month": 12,
+    "day": 8,
+    "observance": {
+      "es": "Fecha del Dicasterio: 8 de diciembre, en referencia a su muerte en Lima (Perú); no es memoria universal.",
+      "en": "Dicastery date: 8 December, referring to her death in Lima (Peru); not a universal memorial.",
+      "pt": "Data do Dicastério: 8 de dezembro, referente à sua morte em Lima (Peru); não é memória universal."
+    },
+    "canonized": {
+      "year": 2008,
+      "pope": "Benedict XVI",
+      "source": "https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20081012_canonizzazioni.html"
+    },
+    "bio": {
+      "es": "Narcisa de Jesús Martillo Morán nació en Nobol, Ecuador, en 1832. Aprendió labores de costura y, después de quedar huérfana, se trasladó a Guayaquil, donde trabajó para sostenerse. Encontró en la vida de Mariana de Jesús de Quito una inspiración para su propio camino espiritual. Buscó orientación de sacerdotes y fue configurando una vocación de oración intensa sin profesar como religiosa en un instituto.\n\nEn 1868 viajó a Lima y encontró alojamiento en el convento dominicano del Patrocinio, donde permaneció como laica. Allí murió el 8 de diciembre de 1869. Benedicto XVI la canonizó el 12 de octubre de 2008. Su historia pone de relieve la dignidad del trabajo cotidiano y la posibilidad de una vida profundamente cristiana fuera de un convento. Su ejemplo de fidelidad a Dios puede iluminar especialmente a quienes deben dejar su hogar para ganarse la vida.",
+      "en": "Narcisa of Jesus Martillo Morán was born in Nobol, Ecuador, in 1832. She learned sewing and, after losing her parents, moved to Guayaquil, where she worked to support herself. The life of Mariana of Jesus of Quito inspired her own spiritual journey. She sought guidance from priests and gradually developed a vocation centered on prayer, without taking religious vows in an institute.\n\nIn 1868 she travelled to Lima and found accommodation in the Dominican convent of Patrocinio, where she remained a laywoman. She died there on 8 December 1869. Benedict XVI canonized her on 12 October 2008. Her story brings out the dignity of ordinary work and the possibility of living a deeply Christian life outside a religious community. Her fidelity to God offers particular encouragement to people who must leave home to earn their living.",
+      "pt": "Narcisa de Jesus Martillo Morán nasceu em Nobol, no Equador, em 1832. Aprendeu a costurar e, depois de ficar órfã, mudou-se para Guayaquil, onde trabalhou para garantir seu sustento. Encontrou na vida de Mariana de Jesus de Quito uma inspiração para o próprio caminho espiritual. Buscou a orientação de sacerdotes e desenvolveu uma vocação centrada na oração, sem professar votos religiosos num instituto.\n\nEm 1868 viajou para Lima e encontrou acolhida no convento dominicano do Patrocinio, onde permaneceu como leiga. Ali morreu em 8 de dezembro de 1869. Bento XVI a canonizou em 12 de outubro de 2008. Sua história evidencia a dignidade do trabalho cotidiano e a possibilidade de viver profundamente a fé cristã fora de uma comunidade religiosa. Sua fidelidade a Deus oferece um estímulo especial a quem precisa deixar a própria terra para garantir o sustento."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20081012_canonizzazioni.html",
+      "https://www.causesanti.va/it/santi-e-beati/narcisa-de-jesus-martillo-moran.html"
+    ]
+  },
+  {
+    "key": "w_miguel_febres_cordero",
+    "name": {
+      "es": "Miguel Febres Cordero",
+      "en": "Miguel Febres Cordero",
+      "pt": "Miguel Febres Cordero"
+    },
+    "region": "americas",
+    "country": {
+      "es": "Ecuador y España",
+      "en": "Ecuador and Spain",
+      "pt": "Equador e Espanha"
+    },
+    "month": 2,
+    "day": 9,
+    "observance": {
+      "es": "Memoria celebrada el 9 de febrero por los Hermanos de las Escuelas Cristianas. No es memoria universal.",
+      "en": "Memorial celebrated on 9 February by the Brothers of the Christian Schools. Not a universal memorial.",
+      "pt": "Memória celebrada em 9 de fevereiro pelos Irmãos das Escolas Cristãs. Não é memória universal."
+    },
+    "canonized": {
+      "year": 1984,
+      "pope": "John Paul II",
+      "source": "https://www.vatican.va/content/john-paul-ii/la/apost_letters/1984/documents/hf_jp-ii_apl_19841021_febres-cordero.html"
+    },
+    "bio": {
+      "es": "Francisco Febres Cordero nació en Cuenca, Ecuador, en 1854. Conoció a los Hermanos de las Escuelas Cristianas durante su formación escolar y decidió incorporarse al instituto con el nombre de Miguel. Como religioso laico se dedicó a enseñar, a preparar materiales didácticos y a acompañar la formación cristiana de sus alumnos. Su labor en el campo de la lengua española le valió el reconocimiento de instituciones académicas.\n\nEn sus últimos años trabajó en Europa y colaboró en la preparación de jóvenes hermanos. Durante los disturbios de Barcelona de 1909 tuvo que ayudar a poner a salvo a los jóvenes confiados a su cuidado. Murió en Premià de Mar el 9 de febrero de 1910. Juan Pablo II lo canonizó en 1984. El Hermano Miguel muestra que la dedicación intelectual y la atención paciente a los estudiantes son formas concretas de servicio al Evangelio.",
+      "en": "Francisco Febres Cordero was born in Cuenca, Ecuador, in 1854. He encountered the Brothers of the Christian Schools during his schooling and decided to join the institute, taking the name Miguel. As a lay religious brother he devoted himself to teaching, developing educational materials and fostering the Christian formation of his students. His contributions to the study of the Spanish language earned recognition from academic institutions.\n\nIn his later years he worked in Europe and helped train young brothers. During the unrest in Barcelona in 1909 he helped bring the young people entrusted to his care to safety. He died at Premià de Mar on 9 February 1910. John Paul II canonized him in 1984. Brother Miguel shows how intellectual dedication and patient attention to students can become concrete forms of service to the Gospel.",
+      "pt": "Francisco Febres Cordero nasceu em Cuenca, no Equador, em 1854. Conheceu os Irmãos das Escolas Cristãs durante a formação escolar e decidiu ingressar no instituto, adotando o nome Miguel. Como irmão religioso leigo, dedicou-se ao ensino, à preparação de materiais didáticos e à formação cristã de seus alunos. Seu trabalho no campo da língua espanhola recebeu o reconhecimento de instituições acadêmicas.\n\nNos últimos anos de vida trabalhou na Europa e colaborou na preparação dos jovens irmãos. Durante os conflitos em Barcelona, em 1909, ajudou a colocar em segurança os jovens confiados aos seus cuidados. Morreu em Premià de Mar em 9 de fevereiro de 1910. João Paulo II o canonizou em 1984. O Irmão Miguel mostra que a dedicação intelectual e a atenção paciente aos estudantes podem tornar-se formas concretas de serviço ao Evangelho."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/john-paul-ii/la/apost_letters/1984/documents/hf_jp-ii_apl_19841021_febres-cordero.html",
+      "https://www.lasalle.org/santidad-lasaliana/san-miguel-febres-cordero/",
+      "https://www.lasalle.org/san-miguel-febres-cordero-educador-catequista-y-academico/"
+    ]
+  },
+  {
+    "key": "w_juan_macias",
+    "name": {
+      "es": "Juan Macías",
+      "en": "John Macías",
+      "pt": "João Macías"
+    },
+    "region": "americas",
+    "country": {
+      "es": "España y Perú",
+      "en": "Spain and Peru",
+      "pt": "Espanha e Peru"
+    },
+    "month": 9,
+    "day": 18,
+    "observance": {
+      "es": "Celebración en Perú el 18 de septiembre (Conferencia Episcopal Peruana); el Dicasterio indica el 16 de septiembre, fecha de su muerte. No es memoria universal.",
+      "en": "Celebrated in Peru on 18 September (Peruvian Bishops’ Conference); the Dicastery gives 16 September, the date of his death. Not a universal memorial.",
+      "pt": "Celebração no Peru em 18 de setembro (Conferência Episcopal Peruana); o Dicastério indica 16 de setembro, data de sua morte. Não é memória universal."
+    },
+    "canonized": {
+      "year": 1975,
+      "pope": "Paul VI",
+      "source": "https://www.vatican.va/content/paul-vi/es/homilies/1975/documents/hf_p-vi_hom_19750928.html"
+    },
+    "bio": {
+      "es": "Juan Macías nació en Extremadura, España, en 1585. Quedó huérfano a temprana edad y trabajó como pastor. Ya adulto emprendió el viaje a América y llegó a Lima, donde ingresó en la Orden de Predicadores en 1622. Vivió como hermano cooperador en el convento de la Magdalena, sin recibir la ordenación sacerdotal. Desempeñó tareas sencillas que le permitían encontrarse diariamente con las personas que acudían al convento.\n\nDedicó especial atención a los pobres, los enfermos y las personas esclavizadas. La oración ocupaba un lugar fundamental en su vida, particularmente el rosario por los difuntos. Fue contemporáneo de Martín de Porres. Murió en Lima el 16 de septiembre de 1645 y Pablo VI lo canonizó en 1975. Su vida recuerda que ningún oficio es insignificante cuando se realiza con caridad y que la acogida del necesitado pertenece al corazón de la misión cristiana.",
+      "en": "John Macías was born in Extremadura, Spain, in 1585. Orphaned while young, he worked as a shepherd. As an adult he travelled to the Americas and reached Lima, where he joined the Order of Preachers in 1622. He lived as a lay brother at the convent of La Magdalena, without being ordained a priest. His ordinary duties brought him into daily contact with the people who came to the convent.\n\nHe paid particular attention to people who were poor, sick or enslaved. Prayer was fundamental to his life, especially praying the rosary for the departed. He was a contemporary of Martin de Porres. He died in Lima on 16 September 1645, and Paul VI canonized him in 1975. His life reminds Christians that no task is insignificant when performed with charity and that welcoming those in need is central to Christian mission.",
+      "pt": "João Macías nasceu na Extremadura, Espanha, em 1585. Ficou órfão ainda jovem e trabalhou como pastor de ovelhas. Já adulto, viajou para a América e chegou a Lima, onde ingressou na Ordem dos Pregadores em 1622. Viveu como irmão cooperador no convento da Magdalena, sem receber a ordenação sacerdotal. Exerceu tarefas simples que o colocavam diariamente em contato com as pessoas que procuravam o convento.\n\nDedicou atenção especial aos pobres, enfermos e pessoas escravizadas. A oração ocupava lugar fundamental em sua vida, sobretudo a recitação do rosário pelos falecidos. Foi contemporâneo de Martinho de Porres. Morreu em Lima em 16 de setembro de 1645 e Paulo VI o canonizou em 1975. Sua vida recorda que nenhuma tarefa é insignificante quando realizada com caridade e que acolher as pessoas necessitadas pertence ao coração da missão cristã."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/paul-vi/es/homilies/1975/documents/hf_p-vi_hom_19750928.html",
+      "https://noticias.iglesia.org.pe/18-de-septiembre-san-juan-macias-padre-de-los-pobres-y-protector-de-las-almas/",
+      "https://www.dominicos.org/quienes-somos/grandes-figuras/san-juan-macias/",
+      "https://www.causesanti.va/it/santi-e-beati/juan-macias.html"
+    ]
+  },
+  {
+    "key": "w_francisco_solano",
+    "name": {
+      "es": "Francisco Solano",
+      "en": "Francis Solano",
+      "pt": "Francisco Solano"
+    },
+    "region": "americas",
+    "country": {
+      "es": "España, Perú y Argentina",
+      "en": "Spain, Peru and Argentina",
+      "pt": "Espanha, Peru e Argentina"
+    },
+    "month": 7,
+    "day": 14,
+    "observance": {
+      "es": "Conmemoración franciscana el 14 de julio, también indicada por el Dicasterio; no es memoria universal.",
+      "en": "Franciscan commemoration on 14 July, also given by the Dicastery; not a universal memorial.",
+      "pt": "Comemoração franciscana em 14 de julho, também indicada pelo Dicastério; não é memória universal."
+    },
+    "canonized": {
+      "year": 1726,
+      "pope": "Benedict XIII",
+      "source": "https://www.causesanti.va/it/santi-e-beati/francisco-solano.html"
+    },
+    "bio": {
+      "es": "Francisco Solano nació en Montilla, España, en 1549. Ingresó en la Orden de Frailes Menores y recibió la ordenación sacerdotal. A finales del siglo XVI llegó a América, donde realizó largos recorridos por el territorio andino y las misiones de Tucumán. Su actividad se desarrolló en una época de expansión colonial, con profundas transformaciones para los pueblos originarios. Se esforzó por comunicarse con las comunidades a las que era enviado y empleó también la música en su labor pastoral.\n\nEn los últimos años vivió en Lima, donde predicó y desempeñó tareas dentro de su orden. Falleció el 14 de julio de 1610. Benedicto XIII lo canonizó el 27 de diciembre de 1726. Su ejemplo invita a los cristianos a salir de su propio ambiente para compartir la fe, con sencillez y disponibilidad, respetando la dignidad de quienes encuentran.",
+      "en": "Francis Solano was born in Montilla, Spain, in 1549. He entered the Order of Friars Minor and was ordained a priest. Toward the end of the sixteenth century he travelled to the Americas, journeying across Andean territories and the missions of Tucumán. His ministry unfolded during colonial expansion, a time of profound changes for Indigenous peoples. He sought to communicate with the communities to which he was sent and also used music in his pastoral work.\n\nDuring his final years he lived in Lima, where he preached and carried out responsibilities within his order. He died on 14 July 1610. Benedict XIII canonized him on 27 December 1726. His example invites Christians to venture beyond familiar surroundings to share their faith with simplicity and generosity, while respecting the dignity of the people they encounter.",
+      "pt": "Francisco Solano nasceu em Montilla, na Espanha, em 1549. Ingressou na Ordem dos Frades Menores e recebeu a ordenação sacerdotal. No final do século XVI chegou à América, onde percorreu extensas regiões andinas e as missões de Tucumán. Sua atividade desenvolveu-se durante a expansão colonial, período de profundas mudanças para os povos originários. Procurou comunicar-se com as comunidades às quais era enviado e utilizou também a música no trabalho pastoral.\n\nNos últimos anos viveu em Lima, onde pregou e assumiu responsabilidades dentro de sua ordem. Faleceu em 14 de julho de 1610. Bento XIII o canonizou em 27 de dezembro de 1726. Seu exemplo convida os cristãos a sair de seu ambiente habitual para partilhar a fé com simplicidade e disponibilidade, respeitando a dignidade das pessoas que encontram."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.causesanti.va/it/santi-e-beati/francisco-solano.html",
+      "https://www.causesanti.va/it/celebrazioni/canonizzazioni/1726.html",
+      "https://www.ofmsantoantonio.org/santo-do-dia/1905-07-14"
+    ]
+  },
+  {
+    "key": "w_pedro_de_san_jose_betancur",
+    "name": {
+      "es": "Pedro de San José Betancur",
+      "en": "Peter of Saint Joseph Betancur",
+      "pt": "Pedro de São José Betancur"
+    },
+    "region": "americas",
+    "country": {
+      "es": "España y Guatemala",
+      "en": "Spain and Guatemala",
+      "pt": "Espanha e Guatemala"
+    },
+    "month": 4,
+    "day": 24,
+    "observance": {
+      "es": "Celebración el 24 de abril según la diócesis guatemalteca de Sololá-Chimaltenango; el Dicasterio señala el 25 de abril. No es memoria universal.",
+      "en": "Celebrated on 24 April by Guatemala's Diocese of Sololá-Chimaltenango; the Dicastery lists 25 April. Not a universal memorial.",
+      "pt": "Celebração em 24 de abril na Diocese de Sololá-Chimaltenango, Guatemala; o Dicastério indica 25 de abril. Não é memória universal."
+    },
+    "canonized": {
+      "year": 2002,
+      "pope": "John Paul II",
+      "source": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020730_canonization-guatemala.html"
+    },
+    "bio": {
+      "es": "Pedro de San José Betancur nació en Tenerife en 1626 y viajó a América siendo joven. Llegó a la ciudad de Santiago de Guatemala, hoy Antigua Guatemala, donde conoció de cerca la pobreza y las dificultades de las personas sin recursos. Se incorporó a la Tercera Orden franciscana y vivió su vocación como laico, inspirado especialmente por los misterios de Belén y de la cruz de Cristo.\n\nOrganizó un lugar de acogida para quienes necesitaban cuidados durante su convalecencia, y promovió también la educación de niños y jóvenes. Su obra dio origen a la familia religiosa betlemita. Falleció el 25 de abril de 1667 y fue canonizado por Juan Pablo II en Guatemala el 30 de julio de 2002. Su vida enseña a reconocer a Cristo en las personas abandonadas y a convertir la compasión en obras duraderas de hospitalidad.",
+      "en": "Peter of Saint Joseph Betancur was born in Tenerife in 1626 and travelled to the Americas as a young man. He reached Santiago de Guatemala, now Antigua Guatemala, where he encountered poverty and the hardships experienced by people without resources. He joined the Franciscan Third Order and lived his vocation as a layman, drawing particular inspiration from the mysteries of Bethlehem and the cross of Christ.\n\nHe organized a place of welcome for people who needed care during their recovery from illness and also promoted education for children and young people. His work gave rise to the Bethlemite religious family. He died on 25 April 1667 and was canonized by John Paul II in Guatemala on 30 July 2002. His life teaches Christians to recognize Christ in those who are abandoned and to turn compassion into lasting works of hospitality.",
+      "pt": "Pedro de São José Betancur nasceu em Tenerife, em 1626, e viajou para a América ainda jovem. Chegou à cidade de Santiago de Guatemala, hoje Antigua Guatemala, onde conheceu de perto a pobreza e as dificuldades das pessoas sem recursos. Integrou a Ordem Terceira franciscana e viveu sua vocação como leigo, inspirando-se especialmente nos mistérios de Belém e da cruz de Cristo.\n\nOrganizou um espaço de acolhimento para pessoas que precisavam de cuidados durante a recuperação de doenças e promoveu também a educação de crianças e jovens. Sua obra deu origem à família religiosa betlemita. Faleceu em 25 de abril de 1667 e foi canonizado por João Paulo II na Guatemala em 30 de julho de 2002. Sua vida ensina a reconhecer Cristo nas pessoas abandonadas e a transformar a compaixão em obras duradouras de hospitalidade."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020730_canonization-guatemala.html",
+      "https://www.causesanti.va/it/santi-e-beati/pedro-de-san-jose-betancurt.html",
+      "https://diocesisdesololachimaltenango.com/2026/04/24/24-abril-santo-hermano-pedro-de-betancourt-2/"
+    ]
+  },
+  {
+    "key": "w_oscar_romero",
+    "name": {
+      "es": "Óscar Arnulfo Romero",
+      "en": "Óscar Arnulfo Romero",
+      "pt": "Óscar Arnulfo Romero"
+    },
+    "region": "americas",
+    "country": {
+      "es": "El Salvador",
+      "en": "El Salvador",
+      "pt": "El Salvador"
+    },
+    "month": 3,
+    "day": 24,
+    "observance": {
+      "es": "Fecha del Dicasterio: 24 de marzo, aniversario de su martirio en El Salvador; no es memoria universal.",
+      "en": "Dicastery date: 24 March, anniversary of his martyrdom in El Salvador; not a universal memorial.",
+      "pt": "Data do Dicastério: 24 de março, aniversário de seu martírio em El Salvador; não é memória universal."
+    },
+    "canonized": {
+      "year": 2018,
+      "pope": "Francis",
+      "source": "https://www.vatican.va/content/francesco/en/homilies/2018/documents/papa-francesco_20181014_omelia-canonizzazione.html"
+    },
+    "bio": {
+      "es": "Óscar Arnulfo Romero nació en Ciudad Barrios, El Salvador, en 1917. Se formó para el sacerdocio y fue ordenado en Roma en 1942. Después de ejercer distintos ministerios en su país, fue nombrado arzobispo de San Salvador en 1977. La violencia política, la represión y las graves desigualdades sociales planteaban entonces desafíos urgentes a la comunidad cristiana. El asesinato de su amigo, el jesuita Rutilio Grande, marcó profundamente su ministerio.\n\nEn sus homilías dominicales explicó las exigencias del Evangelio ante el sufrimiento de la población, denunció atropellos a la dignidad humana y pidió el fin de la violencia. Fue asesinado el 24 de marzo de 1980 mientras celebraba la misa. La Iglesia reconoció su martirio y Francisco lo canonizó en 2018. Su testimonio recuerda la responsabilidad pastoral de acompañar a las víctimas y defender la vida humana sin convertir la fe en un instrumento partidista.",
+      "en": "Óscar Arnulfo Romero was born in Ciudad Barrios, El Salvador, in 1917. He trained for the priesthood and was ordained in Rome in 1942. After serving in various ministries in his homeland, he became Archbishop of San Salvador in 1977. Political violence, repression and severe social inequality presented urgent challenges to the Christian community. The murder of his friend, the Jesuit Rutilio Grande, deeply affected his ministry.\n\nIn his Sunday homilies he explained the demands of the Gospel in the face of people's suffering, spoke against violations of human dignity and called for an end to violence. He was murdered on 24 March 1980 while celebrating Mass. The Church recognized his martyrdom, and Francis canonized him in 2018. His witness recalls the pastoral responsibility to accompany victims and defend human life without turning faith into a partisan instrument.",
+      "pt": "Óscar Arnulfo Romero nasceu em Ciudad Barrios, em El Salvador, em 1917. Preparou-se para o sacerdócio e foi ordenado em Roma, em 1942. Depois de exercer diferentes ministérios em seu país, foi nomeado arcebispo de San Salvador em 1977. A violência política, a repressão e as graves desigualdades sociais apresentavam desafios urgentes à comunidade cristã. O assassinato de seu amigo, o jesuíta Rutilio Grande, marcou profundamente seu ministério.\n\nNas homilias dominicais explicou as exigências do Evangelho diante do sofrimento da população, denunciou violações da dignidade humana e pediu o fim da violência. Foi assassinado em 24 de março de 1980 enquanto celebrava a missa. A Igreja reconheceu seu martírio e Francisco o canonizou em 2018. Seu testemunho recorda a responsabilidade pastoral de acompanhar as vítimas e defender a vida humana sem transformar a fé em instrumento partidário."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/francesco/en/homilies/2018/documents/papa-francesco_20181014_omelia-canonizzazione.html",
+      "https://www.causesanti.va/it/santi-e-beati/oscar-romero.html"
+    ]
+  },
+  {
+    "key": "w_dulce_dos_pobres",
+    "name": {
+      "es": "Dulce de los Pobres",
+      "en": "Dulce of the Poor",
+      "pt": "Dulce dos Pobres"
+    },
+    "region": "brazil",
+    "country": {
+      "es": "Brasil",
+      "en": "Brazil",
+      "pt": "Brasil"
+    },
+    "month": 8,
+    "day": 13,
+    "observance": {
+      "es": "Celebración incluida en el calendario propio de Brasil (CNBB). No es memoria universal.",
+      "en": "Celebration included in Brazil's proper calendar (CNBB). Not a universal memorial.",
+      "pt": "Celebração incluída no calendário próprio do Brasil (CNBB). Não é memória universal."
+    },
+    "canonized": {
+      "year": 2019,
+      "pope": "Francis",
+      "source": "https://www.vatican.va/content/francesco/pt/homilies/2019/documents/papa-francesco_20191013_omelia-canonizzazione.html"
+    },
+    "bio": {
+      "es": "María Rita Lopes Pontes nació en Salvador de Bahía en 1914. Desde joven se interesó por las personas que vivían en condiciones de pobreza. Ingresó en las Hermanas Misioneras de la Inmaculada Concepción de la Madre de Dios y tomó el nombre de Dulce. Trabajó en la enseñanza y en la asistencia sanitaria, acercándose también a las familias de los trabajadores de su ciudad.\n\nLa falta de lugares adecuados para atender a los enfermos la llevó a buscar espacios de acogida y a organizar una obra social que creció con el apoyo de muchas personas. De aquella iniciativa surgieron las Obras Sociales Hermana Dulce, que continúan prestando asistencia en Bahía. Murió en 1992 y Francisco la canonizó en 2019. Su testimonio muestra cómo la caridad puede transformar una preocupación personal en una respuesta comunitaria y organizada al sufrimiento.",
+      "en": "Maria Rita Lopes Pontes was born in Salvador, Bahia, in 1914. From her youth she took an interest in people living in poverty. She entered the Missionary Sisters of the Immaculate Conception of the Mother of God and took the name Dulce. She worked in education and health care, becoming involved with the families of workers in her city as well.\n\nThe shortage of suitable places for sick people led her to find spaces where they could receive care and to organize a charitable undertaking that grew with the help of many supporters. This work developed into the Sister Dulce Social Works, which continue to provide assistance in Bahia. She died in 1992 and Francis canonized her in 2019. Her witness shows how charity can transform a personal concern into an organized community response to suffering.",
+      "pt": "Maria Rita Lopes Pontes nasceu em Salvador, na Bahia, em 1914. Desde jovem interessou-se pelas pessoas que viviam em situação de pobreza. Ingressou nas Irmãs Missionárias da Imaculada Conceição da Mãe de Deus e recebeu o nome de Dulce. Trabalhou no ensino e na assistência à saúde, aproximando-se também das famílias dos trabalhadores de sua cidade.\n\nA falta de lugares adequados para atender os enfermos levou-a a procurar espaços de acolhimento e a organizar uma obra social que cresceu com o apoio de muitas pessoas. Dessa iniciativa nasceram as Obras Sociais Irmã Dulce, que continuam prestando assistência na Bahia. Morreu em 1992 e foi canonizada por Francisco em 2019. Seu testemunho mostra como a caridade pode transformar uma preocupação pessoal numa resposta comunitária e organizada ao sofrimento, sustentada pela colaboração de pessoas de diferentes origens."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/francesco/pt/homilies/2019/documents/papa-francesco_20191013_omelia-canonizzazione.html",
+      "https://www.cnbb.org.br/missal-romano-calendario-proprio-dos-santos-brasil/",
+      "https://www.causesanti.va/it/santi-e-beati/dulce-lopes-pontes.html",
+      "https://www.irmadulce.org.br/santa-dulce-dos-pobres"
+    ]
+  },
+  {
+    "key": "w_frei_galvao",
+    "name": {
+      "es": "Antonio de Santa Ana Galvão (Frei Galvão)",
+      "en": "Anthony of Saint Anne Galvão (Frei Galvão)",
+      "pt": "Antônio de Sant'Ana Galvão (Frei Galvão)"
+    },
+    "region": "brazil",
+    "country": {
+      "es": "Brasil",
+      "en": "Brazil",
+      "pt": "Brasil"
+    },
+    "month": 10,
+    "day": 25,
+    "observance": {
+      "es": "Celebración propia de Brasil el 25 de octubre (CNBB); el Dicasterio indica el 23 de diciembre. No es memoria universal.",
+      "en": "Brazilian proper celebration on 25 October (CNBB); the Dicastery gives 23 December. Not a universal memorial.",
+      "pt": "Celebração própria do Brasil em 25 de outubro (CNBB); o Dicastério indica 23 de dezembro. Não é memória universal."
+    },
+    "canonized": {
+      "year": 2007,
+      "pope": "Benedict XVI",
+      "source": "https://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20070511_canonization-brazil.html"
+    },
+    "bio": {
+      "es": "Antonio de Santa Ana Galvão nació en Guaratinguetá, Brasil, en 1739. Ingresó en la orden franciscana y fue ordenado sacerdote en el siglo XVIII. Ejerció su ministerio principalmente en São Paulo, donde se dedicó a la predicación, la confesión y el acompañamiento espiritual. La oración y la devoción mariana alimentaban su disponibilidad para atender a las personas que buscaban consejo.\n\nParticipó en la fundación del Recolhimento de Nossa Senhora da Luz, una comunidad femenina de vida religiosa, y colaboró en el desarrollo de sus edificios. Su labor pastoral abarcó tanto la atención espiritual como las necesidades concretas de los fieles. Murió en São Paulo en 1822. Benedicto XVI lo canonizó el 11 de mayo de 2007 durante su viaje a Brasil. Su vida propone un modelo de sacerdote cercano, capaz de unir la contemplación con el servicio cotidiano y paciente a la comunidad.",
+      "en": "Anthony of Saint Anne Galvão was born in Guaratinguetá, Brazil, in 1739. He joined the Franciscan order and was ordained a priest in the eighteenth century. He exercised his ministry principally in São Paulo, devoting himself to preaching, hearing confessions and providing spiritual guidance. Prayer and Marian devotion nourished his readiness to welcome people who sought counsel.\n\nHe helped establish the Recolhimento of Our Lady of Light, a women's religious community, and contributed to the development of its buildings. His pastoral work addressed both spiritual concerns and the practical needs of the faithful. He died in São Paulo in 1822. Benedict XVI canonized him on 11 May 2007 during his visit to Brazil. His life offers an example of a priest who remains close to people and brings contemplation together with patient, daily service to the community.",
+      "pt": "Antônio de Sant'Ana Galvão nasceu em Guaratinguetá, no Brasil, em 1739. Ingressou na ordem franciscana e foi ordenado sacerdote no século XVIII. Exerceu seu ministério principalmente em São Paulo, dedicando-se à pregação, às confissões e ao acompanhamento espiritual. A oração e a devoção mariana alimentavam sua disponibilidade para acolher as pessoas que buscavam orientação.\n\nParticipou da fundação do Recolhimento de Nossa Senhora da Luz, uma comunidade feminina de vida religiosa, e colaborou na construção de seus edifícios. Seu trabalho pastoral abrangia tanto a assistência espiritual quanto as necessidades concretas dos fiéis. Morreu em São Paulo, em 1822. Bento XVI o canonizou em 11 de maio de 2007, durante sua viagem ao Brasil. Sua vida propõe um modelo de sacerdote próximo das pessoas, capaz de unir a contemplação ao serviço cotidiano e paciente à comunidade."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20070511_canonization-brazil.html",
+      "https://www.cnbb.org.br/missal-romano-calendario-proprio-dos-santos-brasil/",
+      "https://www.causesanti.va/it/santi-e-beati/antonio-de-sant-anna-galvao.html",
+      "https://www.cnbb.org.br/frei-galvao-apostolo-da-caridade/"
+    ]
+  },
+  {
+    "key": "w_madre_paulina",
+    "name": {
+      "es": "Paulina del Corazón Agonizante de Jesús",
+      "en": "Paulina of the Agonizing Heart of Jesus",
+      "pt": "Paulina do Coração Agonizante de Jesus"
+    },
+    "region": "brazil",
+    "country": {
+      "es": "Italia y Brasil",
+      "en": "Italy and Brazil",
+      "pt": "Itália e Brasil"
+    },
+    "month": 7,
+    "day": 9,
+    "observance": {
+      "es": "Celebración incluida en el calendario propio de Brasil (CNBB). No es memoria universal.",
+      "en": "Celebration included in Brazil's proper calendar (CNBB). Not a universal memorial.",
+      "pt": "Celebração incluída no calendário próprio do Brasil (CNBB). Não é memória universal."
+    },
+    "canonized": {
+      "year": 2002,
+      "pope": "John Paul II",
+      "source": "https://www.vatican.va/content/john-paul-ii/pt/homilies/2002/documents/hf_jp-ii_hom_20020519_canonization.html"
+    },
+    "bio": {
+      "es": "Amabile Lucia Visintainer nació en 1865 en Vigolo Vattaro, en el actual territorio italiano. Siendo niña emigró con su familia a Brasil y se estableció en la región de Nova Trento, Santa Catarina. Participó en la vida parroquial y desarrolló una vocación de servicio a las personas enfermas. En 1890 comenzó con una compañera una pequeña obra de asistencia que dio origen a las Hermanitas de la Inmaculada Concepción.\n\nCon el nombre religioso de Paulina, acompañó el crecimiento de la congregación, dedicada a personas necesitadas, especialmente enfermos y niños. Tras dejar el gobierno del instituto continuó prestando servicios humildes dentro de la comunidad. En sus últimos años sufrió una grave enfermedad. Murió el 9 de julio de 1942 en São Paulo y fue canonizada en 2002. Su historia recuerda que la fecundidad de una vocación no depende de conservar un cargo, sino de perseverar en el amor.",
+      "en": "Amabile Lucia Visintainer was born in 1865 in Vigolo Vattaro, in what is now Italy. As a child she emigrated with her family to Brazil and settled in the region of Nova Trento, Santa Catarina. She took part in parish life and developed a vocation of service to sick people. In 1890 she and a companion began a small work of care that gave rise to the Little Sisters of the Immaculate Conception.\n\nTaking the religious name Paulina, she helped the congregation grow in its service to people in need, particularly the sick and children. After leaving the leadership of the institute, she continued to carry out humble tasks within the community. She suffered serious illness in her final years. She died on 9 July 1942 in São Paulo and was canonized in 2002. Her story reminds Christians that the fruitfulness of a vocation depends not on holding office but on persevering in love.",
+      "pt": "Amabile Lucia Visintainer nasceu em 1865 em Vigolo Vattaro, no atual território italiano. Ainda criança emigrou com a família para o Brasil e estabeleceu-se na região de Nova Trento, em Santa Catarina. Participou da vida paroquial e desenvolveu uma vocação de serviço às pessoas enfermas. Em 1890 iniciou, com uma companheira, uma pequena obra de assistência que deu origem às Irmãzinhas da Imaculada Conceição.\n\nCom o nome religioso de Paulina, acompanhou o crescimento da congregação, dedicada às pessoas necessitadas, especialmente enfermos e crianças. Depois de deixar a direção do instituto, continuou a realizar serviços humildes na comunidade. Nos últimos anos sofreu uma doença grave. Morreu em 9 de julho de 1942, em São Paulo, e foi canonizada em 2002. Sua história recorda que a fecundidade de uma vocação não depende de conservar um cargo, mas de perseverar no amor."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/john-paul-ii/pt/homilies/2002/documents/hf_jp-ii_hom_20020519_canonization.html",
+      "https://www.cnbb.org.br/missal-romano-calendario-proprio-dos-santos-brasil/",
+      "https://www.causesanti.va/it/santi-e-beati/paolina-del-cuore-di-gesu-agonizzante.html"
+    ]
+  },
+  {
+    "key": "w_jose_de_anchieta",
+    "name": {
+      "es": "José de Anchieta",
+      "en": "Joseph of Anchieta",
+      "pt": "José de Anchieta"
+    },
+    "region": "brazil",
+    "country": {
+      "es": "España y Brasil",
+      "en": "Spain and Brazil",
+      "pt": "Espanha e Brasil"
+    },
+    "month": 6,
+    "day": 9,
+    "observance": {
+      "es": "Celebración incluida en el calendario propio de Brasil (CNBB). No es memoria universal.",
+      "en": "Celebration included in Brazil's proper calendar (CNBB). Not a universal memorial.",
+      "pt": "Celebração incluída no calendário próprio do Brasil (CNBB). Não é memória universal."
+    },
+    "canonized": {
+      "year": 2014,
+      "pope": "Francis",
+      "source": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2014/04/03/0233/00521.html"
+    },
+    "bio": {
+      "es": "José de Anchieta nació en Tenerife en 1534 y estudió en Coimbra, Portugal. Ingresó en la Compañía de Jesús y llegó a Brasil en 1553. Colaboró con otros jesuitas en la creación del colegio de Piratininga, alrededor del cual se desarrolló la ciudad de São Paulo. En su labor misionera prestó atención al aprendizaje de la lengua tupí y produjo materiales lingüísticos y religiosos destinados a la enseñanza.\n\nOrdenado sacerdote, asumió responsabilidades en la provincia jesuita de Brasil y trabajó en diferentes comunidades. Su misión se desarrolló en medio de la expansión colonial y de conflictos que afectaban profundamente a los pueblos indígenas. Murió en Reritiba, actual Anchieta, el 9 de junio de 1597. Francisco lo inscribió en el catálogo de los santos por canonización equipolente en 2014. Su trayectoria invita a valorar el aprendizaje de las lenguas y el encuentro con otras culturas en la evangelización.",
+      "en": "Joseph of Anchieta was born in Tenerife in 1534 and studied in Coimbra, Portugal. He joined the Society of Jesus and arrived in Brazil in 1553. Together with other Jesuits he helped establish the college at Piratininga, around which the city of São Paulo developed. In his missionary work he devoted attention to learning the Tupi language and produced linguistic and religious materials for teaching.\n\nAfter ordination he assumed responsibilities in the Brazilian Jesuit province and served different communities. His mission unfolded amid colonial expansion and conflicts that profoundly affected Indigenous peoples. He died at Reritiba, now Anchieta, on 9 June 1597. Francis enrolled him among the saints by equipollent canonization in 2014. His life encourages Christians to value the study of languages and encounters with other cultures when sharing the Gospel.",
+      "pt": "José de Anchieta nasceu em Tenerife, em 1534, e estudou em Coimbra, Portugal. Ingressou na Companhia de Jesus e chegou ao Brasil em 1553. Colaborou com outros jesuítas na criação do colégio de Piratininga, em torno do qual se desenvolveu a cidade de São Paulo. No trabalho missionário dedicou atenção ao aprendizado da língua tupi e produziu materiais linguísticos e religiosos destinados ao ensino.\n\nOrdenado sacerdote, assumiu responsabilidades na província jesuíta do Brasil e trabalhou em diferentes comunidades. Sua missão desenvolveu-se em meio à expansão colonial e a conflitos que afetavam profundamente os povos indígenas. Morreu em Reritiba, atual Anchieta, em 9 de junho de 1597. Francisco o inscreveu no catálogo dos santos por canonização equipolente em 2014. Sua trajetória convida a valorizar o aprendizado das línguas e o encontro com outras culturas na evangelização."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2014/04/03/0233/00521.html",
+      "https://www.cnbb.org.br/missal-romano-calendario-proprio-dos-santos-brasil/",
+      "https://www.causesanti.va/it/santi-e-beati/giuseppe-de-anchieta.html",
+      "https://www.vatican.va/content/francesco/en/homilies/2014/documents/papa-francesco_20140424_omelia-san-jose-de-anchieta.html"
+    ]
+  },
+  {
+    "key": "w_martires_cunhau_uruacu",
+    "name": {
+      "es": "Mártires de Cunhaú y Uruaçu",
+      "en": "Martyrs of Cunhaú and Uruaçu",
+      "pt": "Mártires de Cunhaú e Uruaçu"
+    },
+    "region": "brazil",
+    "country": {
+      "es": "Brasil",
+      "en": "Brazil",
+      "pt": "Brasil"
+    },
+    "month": 10,
+    "day": 3,
+    "observance": {
+      "es": "Celebración incluida en el calendario propio de Brasil (CNBB). No es memoria universal.",
+      "en": "Celebration included in Brazil's proper calendar (CNBB). Not a universal memorial.",
+      "pt": "Celebração incluída no calendário próprio do Brasil (CNBB). Não é memória universal."
+    },
+    "canonized": {
+      "year": 2017,
+      "pope": "Francis",
+      "source": "https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171015_omelia-ritodicanonizzazione.html"
+    },
+    "bio": {
+      "es": "André de Soveral, Ambrósio Francisco Ferro, Mateus Moreira y sus compañeros pertenecían a las comunidades católicas de la región que hoy corresponde a Rio Grande do Norte, Brasil. En el siglo XVII aquella zona estaba marcada por la disputa colonial entre portugueses y neerlandeses, con graves consecuencias para la población y su libertad religiosa. En 1645, las comunidades de Cunhaú y Uruaçu sufrieron persecución y muchos fieles perdieron la vida.\n\nLa Iglesia reconoció el martirio de treinta personas de aquellas comunidades, entre ellas dos sacerdotes y fieles laicos. Juan Pablo II los beatificó en 2000 y Francisco los canonizó el 15 de octubre de 2017. Su celebración conjunta en el calendario brasileño tiene lugar el 3 de octubre. Su memoria invita a defender la libertad de conciencia y la convivencia pacífica entre personas de diferentes confesiones, y a reconocer el valor de la fidelidad cristiana en situaciones de persecución.",
+      "en": "André de Soveral, Ambrósio Francisco Ferro, Mateus Moreira and their companions belonged to Catholic communities in what is now Rio Grande do Norte, Brazil. In the seventeenth century the region was affected by colonial rivalry between the Portuguese and the Dutch, with grave consequences for local inhabitants and their religious freedom. In 1645 the communities of Cunhaú and Uruaçu suffered persecution and many faithful people lost their lives.\n\nThe Church recognized the martyrdom of thirty members of those communities, including two priests and laypeople. John Paul II beatified them in 2000, and Francis canonized them on 15 October 2017. Their joint celebration in the Brazilian calendar falls on 3 October. Their memory encourages Christians to uphold freedom of conscience and peaceful coexistence among people of different denominations, and to appreciate the significance of Christian fidelity in the face of persecution.",
+      "pt": "André de Soveral, Ambrósio Francisco Ferro, Mateus Moreira e seus companheiros pertenciam às comunidades católicas da região que hoje corresponde ao Rio Grande do Norte, no Brasil. No século XVII aquela região era marcada pela disputa colonial entre portugueses e neerlandeses, com graves consequências para a população e sua liberdade religiosa. Em 1645, as comunidades de Cunhaú e Uruaçu sofreram perseguição e muitos fiéis perderam a vida.\n\nA Igreja reconheceu o martírio de trinta pessoas dessas comunidades, entre elas dois sacerdotes e fiéis leigos. João Paulo II os beatificou em 2000 e Francisco os canonizou em 15 de outubro de 2017. Sua celebração conjunta no calendário brasileiro ocorre em 3 de outubro. Sua memória convida os cristãos a defender a liberdade de consciência e a convivência pacífica entre pessoas de diferentes confissões e a reconhecer o valor da fidelidade cristã em situações de perseguição."
+    },
+    "patronages": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "quote": null,
+    "sources": [
+      "https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171015_omelia-ritodicanonizzazione.html",
+      "https://www.cnbb.org.br/missal-romano-calendario-proprio-dos-santos-brasil/",
+      "https://www.causesanti.va/it/santi-e-beati/30-martiri-del-brasile.html"
     ]
   }
 ]
