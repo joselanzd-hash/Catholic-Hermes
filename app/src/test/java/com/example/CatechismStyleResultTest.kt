@@ -22,6 +22,18 @@ class CatechismStyleResultTest {
         assertFalse(dark)
     }
 
+    @Test fun webViewStringEncodedJsonIsDecodedAsWell() {
+        var dark = true
+        assertTrue(applyCatechismStyleResult("\"{\\\"ok\\\":true}\"", true,
+            { dark = it }, { fail("Unexpected warning") }))
+        assertFalse(dark)
+        val failures = mutableListOf<CatechismStyleFailure>()
+        assertFalse(applyCatechismStyleResult("\"{\\\"ok\\\":false,\\\"reason\\\":\\\"SELECTOR_EMPTY\\\"}\"", true,
+            { dark = it }, { failures.add(it) }))
+        assertTrue(dark)
+        assertEquals(listOf(CatechismStyleFailure.SELECTOR_EMPTY), failures)
+    }
+
     @Test fun malformedOrUnknownResultUsesOnlyFixedFailureCode() {
         for (raw in listOf(null, "null", "not json", """{"ok":false,"reason":"untrusted text"}""")) {
             var dark = true

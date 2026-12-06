@@ -9,6 +9,7 @@ import android.net.NetworkCapabilities
 import android.net.Uri
 import android.net.http.SslError
 import android.os.Build
+import android.view.ContextThemeWrapper
 import android.webkit.CookieManager
 import android.webkit.SslErrorHandler
 import android.webkit.WebResourceError
@@ -34,9 +35,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
@@ -63,9 +66,12 @@ import com.example.ui.design.AppReadingBar
 import com.example.ui.design.AppSecondaryCapsule
 import com.example.ui.design.appDockInset
 import com.example.ui.theme.LocalAppDesign
+import com.example.ui.theme.LocalAppFontScale
 import com.example.ui.theme.LocalAppTextStyles
 import java.io.ByteArrayInputStream
 import java.util.Locale
+import kotlin.math.roundToInt
+import kotlinx.coroutines.delay
 import org.json.JSONObject
 
 private fun AppLanguage.viewerText(es: String, en: String, pt: String) = when (this) {
@@ -82,17 +88,16 @@ internal fun openCatechismBrowser(context: Context, url: String) {
 private enum class ViewerFailure { OFFLINE, PAGE }
 
 private fun darkeningSupported(): Boolean = runCatching {
-    WebViewFeature.isFeatureSupported(if (Build.VERSION.SDK_INT >= 33)
-        WebViewFeature.ALGORITHMIC_DARKENING else WebViewFeature.FORCE_DARK)
+    WebViewFeature.isFeatureSupported(WebViewFeature.ALGORITHMIC_DARKENING)
 }.getOrDefault(false)
 
 @Suppress("DEPRECATION")
 private fun setCatechismBaseDarkening(settings: WebSettings, night: Boolean) {
-    if (!darkeningSupported()) return
     runCatching {
-        if (Build.VERSION.SDK_INT >= 33) {
+        if (darkeningSupported()) {
             WebSettingsCompat.setAlgorithmicDarkeningAllowed(settings, night)
-        } else {
+        } else if (Build.VERSION.SDK_INT < 33 && WebViewFeature.isFeatureSupported(WebViewFeature.FORCE_DARK)) {
+            // FORCE_DARK may be ignored at targetSdk 36: retain the fallback warning.
             WebSettingsCompat.setForceDark(settings, if (night) WebSettingsCompat.FORCE_DARK_ON else WebSettingsCompat.FORCE_DARK_OFF)
         }
     }
@@ -115,7 +120,7 @@ private data class ViewerStyleAssets(val js: String, val css: String) {
                     if (style) style.remove();
                 }
                 try { ${paragraphScrollScript(paragraph)} } catch (_) {}
-                return result || {ok:false,reason:'SCRIPT_ERROR'};
+                return JSON.stringify(result || {ok:false,reason:'SCRIPT_ERROR'});
             })();
         """.trimIndent()
     }
@@ -130,6 +135,7 @@ private fun missingNetwork(context: Context): Boolean = runCatching {
 
 /** Only pause this WebView, not the process-wide WebView timers. */
 private class LifecycleCatechismWebView(context: Context, private val lifecycle: Lifecycle) : WebView(context) {
+    var styleApplied = false
     var released = false
         private set
     private val observer = LifecycleEventObserver { _, event ->
@@ -189,6 +195,7 @@ internal fun CatechismWebViewer(
     }
     val darkeningAvailable = remember(inspection) { !inspection && darkeningSupported() }
     var attempt by rememberSaveable(paragraph, language) { mutableIntStateOf(0) }
+    var retryChecking by remember(paragraph, language) { mutableStateOf(false) }
     var failure by remember(paragraph, language, attempt, inspection) {
         mutableStateOf(when {
             page == null -> ViewerFailure.PAGE
@@ -197,8 +204,15 @@ internal fun CatechismWebViewer(
         })
     }
     var loading by remember(paragraph, language, attempt, inspection) { mutableStateOf(failure == null) }
+    var styled by remember(paragraph, language, attempt, design.isDark) { mutableStateOf(false) }
+    LaunchedEffect(attempt) {
+        if (retryChecking) {
+            delay(350)
+            retryChecking = false
+        }
+    }
     val change by rememberUpdatedState(onParagraphChange)
-    val fontScale = LocalDensity.current.fontScale
+    val readerTextZoom = (LocalAppFontScale.current * 100).roundToInt().coerceAtLeast(100)
     AppHideTabBar()
     AppInlineTitle(numberLabel)
 
@@ -217,13 +231,19 @@ internal fun CatechismWebViewer(
                         else language.viewerText("No se pudo cargar la página oficial", "The official page could not be loaded", "Não foi possível carregar a página oficial"),
                         icon = if (failure == ViewerFailure.OFFLINE) Icons.Outlined.CloudOff else Icons.Outlined.ErrorOutline,
                         illustration = if (failure == ViewerFailure.OFFLINE) R.drawable.ill_error_offline else null,
-                        action = {
+                        action = if (page == null) null else {
                             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 AppPrimaryCapsule(
                                     label = language.viewerText("Reintentar", "Retry", "Tentar novamente"),
-                                    onClick = { attempt++ },
+                                    onClick = { retryChecking = true; attempt++ },
                                     fillWidth = false,
                                     tag = "catechism_viewer_retry"
+                                )
+                                if (attempt > 0 && failure == ViewerFailure.OFFLINE) Text(
+                                    if (retryChecking) language.viewerText("Comprobando conexión…", "Checking connection…", "Verificando conexão…")
+                                    else language.viewerText("Sigues sin conexión", "Still offline", "Você continua sem conexão"),
+                                    style = styles.footnote, color = design.palette.textSecondary,
+                                    modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }.testTag("catechism_viewer_retry_status")
                                 )
                                 if (failure == ViewerFailure.PAGE && page != null) AppSecondaryCapsule(
                                     label = language.viewerText("Abrir en el navegador", "Open in browser", "Abrir no navegador"),
@@ -239,7 +259,10 @@ internal fun CatechismWebViewer(
                     AndroidView(
                         modifier = Modifier.fillMaxSize(),
                         factory = { ctx ->
-                            LifecycleCatechismWebView(ctx, lifecycle).apply {
+                            // WebView's algorithmic darkening depends on the context's native
+                            // light/dark theme, not Compose's own colors or system dark mode.
+                            val themed = ContextThemeWrapper(ctx, if (design.isDark) android.R.style.Theme_Material else android.R.style.Theme_Material_Light)
+                            LifecycleCatechismWebView(themed, lifecycle).apply {
                                 setBackgroundColor(design.palette.canvas.toArgb())
                                 visibility = android.view.View.INVISIBLE
                                 settings.apply {
@@ -251,7 +274,7 @@ internal fun CatechismWebViewer(
                                     setSupportMultipleWindows(false)
                                     mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
                                     cacheMode = WebSettings.LOAD_NO_CACHE
-                                    textZoom = (fontScale * 100).toInt().coerceAtLeast(100)
+                                    textZoom = readerTextZoom
                                     setCatechismBaseDarkening(this, design.isDark)
                                 }
                                 CookieManager.getInstance().setAcceptThirdPartyCookies(this, false)
@@ -265,9 +288,6 @@ internal fun CatechismWebViewer(
                                         loading = false
                                         view?.stopLoading()
                                         view?.settings?.javaScriptEnabled = false
-                                        generation++
-                                        finished = false
-                                        view?.settings?.let { setCatechismBaseDarkening(it, design.isDark) }
                                         view?.visibility = android.view.View.INVISIBLE
                                     }
                                     override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest): Boolean {
@@ -297,6 +317,11 @@ internal fun CatechismWebViewer(
                                             fail(view)
                                             return
                                         }
+                                        generation++
+                                        finished = false
+                                        (view as? LifecycleCatechismWebView)?.styleApplied = false
+                                        styled = false
+                                        view?.settings?.let { setCatechismBaseDarkening(it, design.isDark) }
                                         view?.settings?.javaScriptEnabled = false
                                         view?.visibility = android.view.View.INVISIBLE
                                         loading = true
@@ -334,6 +359,9 @@ internal fun CatechismWebViewer(
                                             if (!active()) return
                                             generation++
                                             skipStyle = true
+                                            finished = false
+                                            reader.styleApplied = false
+                                            styled = false
                                             reader.settings.javaScriptEnabled = false
                                             setCatechismBaseDarkening(reader.settings, design.isDark)
                                             reader.loadUrl(page.url)
@@ -347,10 +375,10 @@ internal fun CatechismWebViewer(
                                                 fallbackReload()
                                             } else reveal()
                                         }
-                                        reader.postDelayed(timeout, 3000L)
+                                        reader.postDelayed(timeout, 1500L)
                                         val script = if (withStyle) requireNotNull(styleAssets).script(
                                             language.code, cssHex(design.palette.canvas.toArgb()),
-                                            cssHex(design.palette.textPrimary.toArgb()), cssHex(design.palette.accent.toArgb()),
+                                            cssHex(design.palette.textPrimary.toArgb()), cssHex((if (design.isDark) design.palette.accent else design.palette.textPrimary).toArgb()),
                                             page.from, page.to, paragraph
                                         ) else paragraphScrollScript(paragraph)
                                         reader.settings.javaScriptEnabled = true
@@ -358,9 +386,12 @@ internal fun CatechismWebViewer(
                                             reader.evaluateJavascript(script) { result ->
                                                 reader.removeCallbacks(timeout)
                                                 if (!active()) return@evaluateJavascript
-                                                if (withStyle && !applyCatechismStyleResult(result, design.isDark,
+                                                val applied = withStyle && applyCatechismStyleResult(result, design.isDark,
                                                         { setCatechismBaseDarkening(reader.settings, it) },
-                                                        { AppLog.catechismViewerStyle(page.url, it) })) {
+                                                        { AppLog.catechismViewerStyle(page.url, it) })
+                                                reader.styleApplied = applied
+                                                styled = applied
+                                                if (withStyle && !applied) {
                                                     // Also handle malformed callbacks, for which we cannot
                                                     // prove the asset completed its own rollback.
                                                     fallbackReload()
@@ -380,8 +411,8 @@ internal fun CatechismWebViewer(
                         },
                         update = { view ->
                             view.setBackgroundColor(design.palette.canvas.toArgb())
-                            view.settings.textZoom = (fontScale * 100).toInt().coerceAtLeast(100)
-                            // The keyed factory owns darkening; an update must not re-enable it over CSS.
+                            view.settings.textZoom = readerTextZoom
+                            setCatechismBaseDarkening(view.settings, design.isDark && !view.styleApplied)
                         },
                         onRelease = { view -> view.release() }
                     )
@@ -395,15 +426,24 @@ internal fun CatechismWebViewer(
                 )
             }
         }
+        // Provider support alone cannot prove the page really darkened (especially on old
+        // devices). Keep the warning whenever the original page is shown in Night mode.
+        if (design.isDark && !loading && failure == null && !styled) Text(
+            language.viewerText("La página oficial puede tener fondo claro.", "The official page may have a light background.", "A página oficial pode ter fundo claro."),
+            style = styles.footnote, color = design.palette.textSecondary, textAlign = TextAlign.Center,
+            modifier = Modifier.fillMaxWidth().padding(horizontal = design.spacing.gutter).testTag("catechism_viewer_dark_fallback_notice")
+        )
         // Use the full-width footer rather than crowding the four controls at large text sizes.
         Text(
-            language.viewerText("Texto: Libreria Editrice Vaticana · vatican.va", "Text: Libreria Editrice Vaticana · vatican.va", "Texto: Libreria Editrice Vaticana · vatican.va"),
+            language.viewerText("Texto: Libreria Editrice Vaticana\u00A0· vatican.va", "Text: Libreria Editrice Vaticana\u00A0· vatican.va", "Texto: Libreria Editrice Vaticana\u00A0· vatican.va"),
             style = styles.footnote, color = design.palette.textSecondary,
             textAlign = TextAlign.Center,
-            modifier = Modifier.fillMaxWidth().padding(horizontal = design.spacing.gutter).testTag("catechism_viewer_attribution")
+            modifier = Modifier.fillMaxWidth().padding(horizontal = design.spacing.gutter)
+                .padding(top = 4.dp, bottom = 8.dp).testTag("catechism_viewer_attribution")
         )
         AppReadingBar(
             textLabel = "", onText = null,
+            fadeAbove = false,
             start = {
                 AppActionBarItem(
                     Icons.AutoMirrored.Outlined.ArrowBack,

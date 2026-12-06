@@ -6,8 +6,9 @@ import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
 
 internal data class CatechismStyleResult(val ok: Boolean, val reason: String? = null)
 
-private val styleResultAdapter = Moshi.Builder().addLast(KotlinJsonAdapterFactory()).build()
-    .adapter(CatechismStyleResult::class.java)
+private val styleMoshi = Moshi.Builder().addLast(KotlinJsonAdapterFactory()).build()
+private val styleResultAdapter = styleMoshi.adapter(CatechismStyleResult::class.java)
+private val styleStringAdapter = styleMoshi.adapter(String::class.java)
 
 /** The page is untrusted: only the four fixed reason codes leave the callback. */
 internal fun applyCatechismStyleResult(
@@ -16,7 +17,11 @@ internal fun applyCatechismStyleResult(
     setBaseDarkening: (Boolean) -> Unit,
     logFailure: (CatechismStyleFailure) -> Unit
 ): Boolean {
-    val result = runCatching { raw?.let(styleResultAdapter::fromJson) }.getOrNull()
+    val result = runCatching {
+        val value = raw?.trim() ?: return@runCatching null
+        val json = if (value.startsWith('"')) styleStringAdapter.fromJson(value) else value
+        json?.let { styleResultAdapter.fromJson(it) }
+    }.getOrNull()
     if (result?.ok == true && result.reason == null) {
         setBaseDarkening(false)
         return true

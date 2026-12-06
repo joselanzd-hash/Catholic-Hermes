@@ -33,6 +33,7 @@ body p {
 }
 :is(body a[href], body a[href] *) {
     color: var(--c1-link) !important;
+    text-decoration: underline !important;
 }
 body img {
     max-width: 100% !important;

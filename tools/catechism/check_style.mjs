@@ -27,7 +27,7 @@ function palette(name) {
     if (!match) throw new Error(`Missing token ${key}`);
     return `#${match[1]}`;
   };
-  return { canvas: extract('canvas'), text: extract('textPrimary'), link: extract('accent') };
+  return { canvas: extract('canvas'), text: extract('textPrimary'), link: extract(name === 'Light' ? 'textPrimary' : 'accent') };
 }
 const colors = { day: palette('Light'), night: palette('Dark') };
 function luminance(hex) {
@@ -102,7 +102,9 @@ try {
           await page.emulateMedia({ colorScheme: mode === 'night' ? 'dark' : 'light' });
           // Zoom only in this harness; Android uses textZoom. No CSS changes to the source script.
           if (scale !== 100) await page.evaluate(`document.documentElement.style.zoom = '${scale}%'`);
+          const start = performance.now();
           const style = await page.evaluate(expr(p.lang, colors[mode], p.from, p.to));
+          entry.elapsedMs = Math.round(performance.now() - start);
           const retained = await page.locator('#c1-style').count();
           if (retained !== (style.ok ? 1 : 0)) throw new Error('STYLE_ROLLBACK');
           Object.assign(entry, { ok: style.ok, reason: style.reason || null });
