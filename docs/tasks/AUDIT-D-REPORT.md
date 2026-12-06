@@ -114,3 +114,15 @@ Los 111 puntos finales cortos son oraciones/label con punto, no títulos; no hay
 - `saints/images` (215), `devotions/images` (93) y `chaplets/images` (55): todas con entrada.
 
 No se detectaron imágenes de más de 1600 px; la más grande es 1436 px de alto (`heroes/lumen/john.jpg`).
+
+## Resumen
+
+| Parte | Puntos | Fallos | Notas |
+|---|---:|---:|---|
+| 1 Enlaces | 10 anómalas | 2 404 confirmados (Vatican base, Vedruna) + 1 red | 7 API/anti-bot no concluyentes |
+| 2 Biblia | 1.468 candidatos | 0 | 13 falsos positivos aclarados |
+| 3 Catecismo | 1.533 en app main | 0 | 9999 es fixture de test |
+| 4 Ortografía | 1.194 cadenas | 1 espacio doble (L) | resto falso positivo |
+| 5 Duplicados | 668 títulos | 0 | 3 pares distinciones legítimas |
+| 6 Ids/nombres | 3 casos | 1 L, 1 M a revisar, 1 L | ver tabla |
+| 7 Imágenes | 533 | 0 >1600; 110 sin créditos | 110 = 37 orders + 73 heroes + 6 brand |
