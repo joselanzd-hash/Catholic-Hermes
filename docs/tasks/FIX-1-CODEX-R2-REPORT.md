@@ -59,7 +59,7 @@ Alcance: los 7 bloqueantes visuales/UX de `docs/tasks/FIX-1-CODEX.md` (ruta 2), 
 - `ExploreScreenshotTest` (escenario `more`) → **BUILD SUCCESSFUL** para ES/PT día/noche (4 capturas).
 - `BeginnerJourneyScreenshotTest` (ES/PT, 360×780, 130 %) → **PASS** con `es_sources.png` y `pt_sources.png` (captura del paso 1 y del pie de fuentes).
 
-**Pendiente de entorno:** `AppNavigationTest` no completa en esta máquina. El stack muestra que se queda en la espera ancha de la Biblioteca (`AppNavigationTest.kt:118-121`): `performScrollToNode` de `bible_book_directory` a `book_item_gen`, no en la pantalla Más. Es un problema de esa prueba de navegación ancha, previo a los cambios de Más/Confesión; los tests dirigidos de Más/Confesión y los barridos reales de `MoreScreen` sí pasan. No se presenta como prueba verde.
+**Pendiente de entorno:** `AppNavigationTest` ancho está obsoleto: referencia `read_mass_full_button`, que ya no existe en la app, y su espera de la Biblioteca es frágil; por eso no completa. No es un bloqueo de los 7 cambios ni una regresión de Más/Confesión; los tests dirigidos y los barridos reales de `MoreScreen` pasan. La prueba necesita una actualización de mantenimiento del flujo Inicio/Misal, no más cambios de UI.
 
 ## Capturas generadas
 
